@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#f6f1e7"/>
+  <path d="M119 82 q29 -27 45 18" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M85 39 q8 10 65 -14" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M113 24 q21 16 22 7" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M119 87 q16 11 8 11" stroke="#d9c7a7" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M16 57 q-6 22 38 -10" stroke="#d9c7a7" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <g transform="rotate(-4 60 60)">
+    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="76" fill="#8a3324">蛙</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#d9c7a7"/>
+</svg>

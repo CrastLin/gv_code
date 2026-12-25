@@ -1,0 +1,824 @@
+{
+    "version": 1,
+    "hashAlgorithm": "HMAC-SHA256",
+    "generatedAt": "2026-12-04T10:20:04Z",
+    "idiomCount": 8,
+    "items": [
+        {
+            "challengeId": "ch_01f8355f17fea7ba",
+            "nonce": "740a83ba9ae72fd5ca51b5f857eca479",
+            "prompt": "画蛇添足",
+            "tiles": [
+                {
+                    "tileId": "t_59b92261",
+                    "image": "/idioms/hua-she-tian-zu/2-she.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_7afd7cad",
+                    "image": "/idioms/jing-di-zhi-wa/3-zhi.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_84cd3344",
+                    "image": "/idioms/hua-she-tian-zu/4-zu.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_c2f7e4e4",
+                    "image": "/idioms/hua-she-tian-zu/3-tian.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_68b0dc2d",
+                    "image": "/idioms/hua-she-tian-zu/1-hua.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "662e6e3ac3ecf1bf34f4fc3d2d71ad959498d732aaaed47b9536026727b8aee5"
+        },
+        {
+            "challengeId": "ch_3692776a8f956703",
+            "nonce": "4f00ed86049ebfb9ed53470d36b926f9",
+            "prompt": "画蛇添足",
+            "tiles": [
+                {
+                    "tileId": "t_c58f4525",
+                    "image": "/idioms/ke-zhou-qiu-jian/3-qiu.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_c2f7e4e4",
+                    "image": "/idioms/hua-she-tian-zu/3-tian.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_84cd3344",
+                    "image": "/idioms/hua-she-tian-zu/4-zu.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_59b92261",
+                    "image": "/idioms/hua-she-tian-zu/2-she.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_68b0dc2d",
+                    "image": "/idioms/hua-she-tian-zu/1-hua.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "db6b93ca882db7fe7aac71b81a34e450a722c02c1495e816ea2e5a1a7a9b262f"
+        },
+        {
+            "challengeId": "ch_f879d5483a9e17ff",
+            "nonce": "001c95fa8df9cf58d52b7336cf7b1d3b",
+            "prompt": "画蛇添足",
+            "tiles": [
+                {
+                    "tileId": "t_59b92261",
+                    "image": "/idioms/hua-she-tian-zu/2-she.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_c2f7e4e4",
+                    "image": "/idioms/hua-she-tian-zu/3-tian.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_68b0dc2d",
+                    "image": "/idioms/hua-she-tian-zu/1-hua.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_f5ce57ba",
+                    "image": "/idioms/wang-yang-bu-lao/1-wang.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_84cd3344",
+                    "image": "/idioms/hua-she-tian-zu/4-zu.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "d048dbfa3eca89510b5731e0981bace3aeba9841dcfa2b52e645f0b2aed87c15"
+        },
+        {
+            "challengeId": "ch_d780a59e36edcdde",
+            "nonce": "1a2232fd8268db00fc393ca63d969d91",
+            "prompt": "守株待兔",
+            "tiles": [
+                {
+                    "tileId": "t_de0be8b4",
+                    "image": "/idioms/shou-zhu-dai-tu/2-zhu.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_0a703a28",
+                    "image": "/idioms/shou-zhu-dai-tu/4-tu.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_50c33117",
+                    "image": "/idioms/shou-zhu-dai-tu/3-dai.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_e9ae0501",
+                    "image": "/idioms/bei-gong-she-ying/3-she.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_967b0b31",
+                    "image": "/idioms/shou-zhu-dai-tu/1-shou.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "343b450d91b900957992d5ef33d2de5e33ac53dfdb76d963054f98ae9b410e0f"
+        },
+        {
+            "challengeId": "ch_7ffc88d0b4b3889f",
+            "nonce": "a6b032f7003ecf3cf1aa044eb7a18bbd",
+            "prompt": "守株待兔",
+            "tiles": [
+                {
+                    "tileId": "t_967b0b31",
+                    "image": "/idioms/shou-zhu-dai-tu/1-shou.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_0a703a28",
+                    "image": "/idioms/shou-zhu-dai-tu/4-tu.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_8ff3e86f",
+                    "image": "/idioms/ke-zhou-qiu-jian/2-zhou.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_50c33117",
+                    "image": "/idioms/shou-zhu-dai-tu/3-dai.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_de0be8b4",
+                    "image": "/idioms/shou-zhu-dai-tu/2-zhu.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "07692716c245b7172fbe3e02a2c50601c1e9de9d959ed0443d14adb8bfac72be"
+        },
+        {
+            "challengeId": "ch_d9eee954c7f1b1a7",
+            "nonce": "a516bc6b8db111170a0f44dc4f4e121f",
+            "prompt": "守株待兔",
+            "tiles": [
+                {
+                    "tileId": "t_967b0b31",
+                    "image": "/idioms/shou-zhu-dai-tu/1-shou.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_de0be8b4",
+                    "image": "/idioms/shou-zhu-dai-tu/2-zhu.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_2d6b7c7a",
+                    "image": "/idioms/wang-yang-bu-lao/4-lao.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_0a703a28",
+                    "image": "/idioms/shou-zhu-dai-tu/4-tu.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_50c33117",
+                    "image": "/idioms/shou-zhu-dai-tu/3-dai.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "133620606aa5e7fcf126512d7c28b1263e4dbe5d04711f79fdda7c5ab3b47413"
+        },
+        {
+            "challengeId": "ch_ac5624d13be7b8e9",
+            "nonce": "70301ab1cce8631c018ac106c3b5baf6",
+            "prompt": "亡羊补牢",
+            "tiles": [
+                {
+                    "tileId": "t_f5ce57ba",
+                    "image": "/idioms/wang-yang-bu-lao/1-wang.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_b1b44751",
+                    "image": "/idioms/wang-yang-bu-lao/2-yang.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_2d6b7c7a",
+                    "image": "/idioms/wang-yang-bu-lao/4-lao.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_68b0dc2d",
+                    "image": "/idioms/hua-she-tian-zu/1-hua.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_28a1523a",
+                    "image": "/idioms/wang-yang-bu-lao/3-bu.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "3df2405007280b4e6d5823fdde18bdbf74508e7be2117afdfee340f1c293fec7"
+        },
+        {
+            "challengeId": "ch_d3e4f6148958c196",
+            "nonce": "f92716fc5ed2f7deedb4c45361e686d5",
+            "prompt": "亡羊补牢",
+            "tiles": [
+                {
+                    "tileId": "t_28a1523a",
+                    "image": "/idioms/wang-yang-bu-lao/3-bu.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_2d6b7c7a",
+                    "image": "/idioms/wang-yang-bu-lao/4-lao.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_f5ce57ba",
+                    "image": "/idioms/wang-yang-bu-lao/1-wang.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_b1b44751",
+                    "image": "/idioms/wang-yang-bu-lao/2-yang.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_59b92261",
+                    "image": "/idioms/hua-she-tian-zu/2-she.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "a27c293314d63908fd8da441029c566bf3fc56426bc0d5ac4036c72a81301790"
+        },
+        {
+            "challengeId": "ch_dd6639b05d2ef9eb",
+            "nonce": "2135b6280ea4a8a29ad2f55fa35243f0",
+            "prompt": "亡羊补牢",
+            "tiles": [
+                {
+                    "tileId": "t_b1b44751",
+                    "image": "/idioms/wang-yang-bu-lao/2-yang.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_2d6b7c7a",
+                    "image": "/idioms/wang-yang-bu-lao/4-lao.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_f5ce57ba",
+                    "image": "/idioms/wang-yang-bu-lao/1-wang.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_c58f4525",
+                    "image": "/idioms/ke-zhou-qiu-jian/3-qiu.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_28a1523a",
+                    "image": "/idioms/wang-yang-bu-lao/3-bu.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "de38d9be9ba9e40b3056e082946a0cd740c2318b5bec4d02728dc9f1204b8c27"
+        },
+        {
+            "challengeId": "ch_5dddbbc4323854a1",
+            "nonce": "75b2d02d1c20076c3b9600b7d1fd6a63",
+            "prompt": "掩耳盗铃",
+            "tiles": [
+                {
+                    "tileId": "t_ddaaa176",
+                    "image": "/idioms/yu-gong-yi-shan/3-yi.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_eb3b880c",
+                    "image": "/idioms/yan-er-dao-ling/2-er.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_fe67e644",
+                    "image": "/idioms/yan-er-dao-ling/4-ling.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_fd97e2d0",
+                    "image": "/idioms/yan-er-dao-ling/3-dao.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_3d8a037d",
+                    "image": "/idioms/yan-er-dao-ling/1-yan.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "29a63cb9ba5c1a2f4ffeb590c5d2abba0d3a267a9c53c0b147a7e096cab0d742"
+        },
+        {
+            "challengeId": "ch_72f66cc13693e4af",
+            "nonce": "dafc368293096106cc67b1b84dbf5c71",
+            "prompt": "掩耳盗铃",
+            "tiles": [
+                {
+                    "tileId": "t_7afd7cad",
+                    "image": "/idioms/jing-di-zhi-wa/3-zhi.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_eb3b880c",
+                    "image": "/idioms/yan-er-dao-ling/2-er.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_3d8a037d",
+                    "image": "/idioms/yan-er-dao-ling/1-yan.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_fd97e2d0",
+                    "image": "/idioms/yan-er-dao-ling/3-dao.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_fe67e644",
+                    "image": "/idioms/yan-er-dao-ling/4-ling.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "baa97d804475df3857953eaecae54a7b7ba778f895883cff28752ac0d8097297"
+        },
+        {
+            "challengeId": "ch_abefe9219a109d16",
+            "nonce": "e7700c669f2c0ee15f29d073e3be22a2",
+            "prompt": "掩耳盗铃",
+            "tiles": [
+                {
+                    "tileId": "t_f5aabd19",
+                    "image": "/idioms/yu-gong-yi-shan/2-gong.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_fe67e644",
+                    "image": "/idioms/yan-er-dao-ling/4-ling.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_eb3b880c",
+                    "image": "/idioms/yan-er-dao-ling/2-er.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_3d8a037d",
+                    "image": "/idioms/yan-er-dao-ling/1-yan.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_fd97e2d0",
+                    "image": "/idioms/yan-er-dao-ling/3-dao.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "4807adddd5777d4b12728bb5bdd6cca98f1319c76d9ba7b4b425a47bdbfe54cb"
+        },
+        {
+            "challengeId": "ch_7dab4f0bef6c4abb",
+            "nonce": "e0597108dd33e862e8c81f94fd89e4ce",
+            "prompt": "井底之蛙",
+            "tiles": [
+                {
+                    "tileId": "t_78cda7fc",
+                    "image": "/idioms/jing-di-zhi-wa/4-wa.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_7e269ad3",
+                    "image": "/idioms/jing-di-zhi-wa/1-jing.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_4605cd85",
+                    "image": "/idioms/jing-di-zhi-wa/2-di.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_4f232574",
+                    "image": "/idioms/ke-zhou-qiu-jian/1-ke.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_7afd7cad",
+                    "image": "/idioms/jing-di-zhi-wa/3-zhi.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "cb6068b9ce17edfaf2715dc6a0b54208ed76c2423e817994a031d9fc0d27ddaf"
+        },
+        {
+            "challengeId": "ch_97e90ab654fec7a2",
+            "nonce": "64012c38c616e465ebe274e3c93fbd20",
+            "prompt": "井底之蛙",
+            "tiles": [
+                {
+                    "tileId": "t_4605cd85",
+                    "image": "/idioms/jing-di-zhi-wa/2-di.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_78cda7fc",
+                    "image": "/idioms/jing-di-zhi-wa/4-wa.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_7afd7cad",
+                    "image": "/idioms/jing-di-zhi-wa/3-zhi.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_2d6b7c7a",
+                    "image": "/idioms/wang-yang-bu-lao/4-lao.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_7e269ad3",
+                    "image": "/idioms/jing-di-zhi-wa/1-jing.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "4189b762047564aaea022e57a1edbf92664006886774ad3f31fc634763c5f13d"
+        },
+        {
+            "challengeId": "ch_d151caee2114f65d",
+            "nonce": "616baa01927b00a12a8e05ea00a32533",
+            "prompt": "井底之蛙",
+            "tiles": [
+                {
+                    "tileId": "t_7afd7cad",
+                    "image": "/idioms/jing-di-zhi-wa/3-zhi.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_78cda7fc",
+                    "image": "/idioms/jing-di-zhi-wa/4-wa.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_4605cd85",
+                    "image": "/idioms/jing-di-zhi-wa/2-di.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_7e269ad3",
+                    "image": "/idioms/jing-di-zhi-wa/1-jing.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_c58f4525",
+                    "image": "/idioms/ke-zhou-qiu-jian/3-qiu.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "2b49125481b1973aaff512d73bc93945a9823ff6054546a555d78d973ecd90a7"
+        },
+        {
+            "challengeId": "ch_605f10bdf7c436cf",
+            "nonce": "e4ba6cd54ebd6c8a346a826ff2d01c8e",
+            "prompt": "愚公移山",
+            "tiles": [
+                {
+                    "tileId": "t_9748dc94",
+                    "image": "/idioms/yu-gong-yi-shan/4-shan.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_9c9dc0a8",
+                    "image": "/idioms/yu-gong-yi-shan/1-yu.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_f5aabd19",
+                    "image": "/idioms/yu-gong-yi-shan/2-gong.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_28a1523a",
+                    "image": "/idioms/wang-yang-bu-lao/3-bu.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_ddaaa176",
+                    "image": "/idioms/yu-gong-yi-shan/3-yi.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "1f611dbf966fb54f6ddac68d303713c3c9139694603f82b9322a6d29d1927ba0"
+        },
+        {
+            "challengeId": "ch_03d99821e4fb2a0f",
+            "nonce": "646aa8afe6f054ffa61602bb42b99024",
+            "prompt": "愚公移山",
+            "tiles": [
+                {
+                    "tileId": "t_2d6b7c7a",
+                    "image": "/idioms/wang-yang-bu-lao/4-lao.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_ddaaa176",
+                    "image": "/idioms/yu-gong-yi-shan/3-yi.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_f5aabd19",
+                    "image": "/idioms/yu-gong-yi-shan/2-gong.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_9748dc94",
+                    "image": "/idioms/yu-gong-yi-shan/4-shan.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_9c9dc0a8",
+                    "image": "/idioms/yu-gong-yi-shan/1-yu.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "a03295e5392a43d375e979fea90ac7bc807a67a4b1c3a060ff8ff1880791657d"
+        },
+        {
+            "challengeId": "ch_08e286b4b8232dfb",
+            "nonce": "1858f783d7e5dd973ef120914157fd20",
+            "prompt": "愚公移山",
+            "tiles": [
+                {
+                    "tileId": "t_9c9dc0a8",
+                    "image": "/idioms/yu-gong-yi-shan/1-yu.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_9748dc94",
+                    "image": "/idioms/yu-gong-yi-shan/4-shan.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_ddaaa176",
+                    "image": "/idioms/yu-gong-yi-shan/3-yi.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_f5aabd19",
+                    "image": "/idioms/yu-gong-yi-shan/2-gong.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_967b0b31",
+                    "image": "/idioms/shou-zhu-dai-tu/1-shou.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "cae7320f0f4e4a813e15fb37f6aacfca9464906f319bfd4afac8cd791daa55e0"
+        },
+        {
+            "challengeId": "ch_c6f41ccbc00d0df5",
+            "nonce": "fda2fc4f1b7e30b2875a519e8948b002",
+            "prompt": "刻舟求剑",
+            "tiles": [
+                {
+                    "tileId": "t_02c0a362",
+                    "image": "/idioms/ke-zhou-qiu-jian/4-jian.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_8ff3e86f",
+                    "image": "/idioms/ke-zhou-qiu-jian/2-zhou.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_4f232574",
+                    "image": "/idioms/ke-zhou-qiu-jian/1-ke.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_50b806bb",
+                    "image": "/idioms/bei-gong-she-ying/4-ying.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_c58f4525",
+                    "image": "/idioms/ke-zhou-qiu-jian/3-qiu.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "5f52205a773e05370b26b975777abd769ffd25ba3afb4f49275bcab96eaa115d"
+        },
+        {
+            "challengeId": "ch_9ef8a4f2af3670bf",
+            "nonce": "8c23a7fd147d564c418ef90f7ce51408",
+            "prompt": "刻舟求剑",
+            "tiles": [
+                {
+                    "tileId": "t_8ff3e86f",
+                    "image": "/idioms/ke-zhou-qiu-jian/2-zhou.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_02c0a362",
+                    "image": "/idioms/ke-zhou-qiu-jian/4-jian.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_c58f4525",
+                    "image": "/idioms/ke-zhou-qiu-jian/3-qiu.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_f5aabd19",
+                    "image": "/idioms/yu-gong-yi-shan/2-gong.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_4f232574",
+                    "image": "/idioms/ke-zhou-qiu-jian/1-ke.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "220ae1a79a4e55746372f2c6e3c7e5de367a6d70114ab65f2f768358690122b3"
+        },
+        {
+            "challengeId": "ch_1d17a04051200632",
+            "nonce": "8df44bb8728dece4f4f6901307cc6748",
+            "prompt": "刻舟求剑",
+            "tiles": [
+                {
+                    "tileId": "t_4f232574",
+                    "image": "/idioms/ke-zhou-qiu-jian/1-ke.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_7e269ad3",
+                    "image": "/idioms/jing-di-zhi-wa/1-jing.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_8ff3e86f",
+                    "image": "/idioms/ke-zhou-qiu-jian/2-zhou.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_c58f4525",
+                    "image": "/idioms/ke-zhou-qiu-jian/3-qiu.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_02c0a362",
+                    "image": "/idioms/ke-zhou-qiu-jian/4-jian.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "00f23a97375e1bf1175e77bcff7c1d71a56c7a0e19cdf2c2fad76cd5b390efe3"
+        },
+        {
+            "challengeId": "ch_2dbf2c5643bf35bd",
+            "nonce": "ce03cc58c725fdaf491f777e3cd59dae",
+            "prompt": "杯弓蛇影",
+            "tiles": [
+                {
+                    "tileId": "t_c58f4525",
+                    "image": "/idioms/ke-zhou-qiu-jian/3-qiu.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_e9ae0501",
+                    "image": "/idioms/bei-gong-she-ying/3-she.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_17bbef46",
+                    "image": "/idioms/bei-gong-she-ying/1-bei.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_50b806bb",
+                    "image": "/idioms/bei-gong-she-ying/4-ying.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_07e940e2",
+                    "image": "/idioms/bei-gong-she-ying/2-gong.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "b3308ab1a440bef07fc8f5db2ac0e9bebea5c50ba358befe13e72e66b74aa817"
+        },
+        {
+            "challengeId": "ch_233265460e9d9e2f",
+            "nonce": "898b475e0ff3d3a03c07b7f28a224389",
+            "prompt": "杯弓蛇影",
+            "tiles": [
+                {
+                    "tileId": "t_e9ae0501",
+                    "image": "/idioms/bei-gong-she-ying/3-she.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_b1b44751",
+                    "image": "/idioms/wang-yang-bu-lao/2-yang.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_17bbef46",
+                    "image": "/idioms/bei-gong-she-ying/1-bei.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_07e940e2",
+                    "image": "/idioms/bei-gong-she-ying/2-gong.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_50b806bb",
+                    "image": "/idioms/bei-gong-she-ying/4-ying.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "81524f0d8b2ca9e636a50f4d174f72bfbead7e8133bf162e29d7e30256247fc8"
+        },
+        {
+            "challengeId": "ch_c4ee93b928a02a3f",
+            "nonce": "dde540a8d191738775aefd28c15ae25d",
+            "prompt": "杯弓蛇影",
+            "tiles": [
+                {
+                    "tileId": "t_07e940e2",
+                    "image": "/idioms/bei-gong-she-ying/2-gong.svg",
+                    "alt": "候选图块 1"
+                },
+                {
+                    "tileId": "t_4605cd85",
+                    "image": "/idioms/jing-di-zhi-wa/2-di.svg",
+                    "alt": "候选图块 2"
+                },
+                {
+                    "tileId": "t_17bbef46",
+                    "image": "/idioms/bei-gong-she-ying/1-bei.svg",
+                    "alt": "候选图块 3"
+                },
+                {
+                    "tileId": "t_50b806bb",
+                    "image": "/idioms/bei-gong-she-ying/4-ying.svg",
+                    "alt": "候选图块 4"
+                },
+                {
+                    "tileId": "t_e9ae0501",
+                    "image": "/idioms/bei-gong-she-ying/3-she.svg",
+                    "alt": "候选图块 5"
+                }
+            ],
+            "selectCount": 4,
+            "expectedHash": "77710744257dddb62385a806782e125243237de5a3b7d9aacbcbfa9336ba2573"
+        }
+    ]
+}

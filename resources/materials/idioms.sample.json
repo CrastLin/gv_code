@@ -1,0 +1,13 @@
+{
+  "_comment": "示例题库：idioms[].idiom 为成语，images[i] 为第 i 个字的图片相对路径（相对 --image-base-url）。",
+  "idioms": [
+    { "idiom": "画蛇添足", "images": ["hua-she-tian-zu/1-hua.svg", "hua-she-tian-zu/2-she.svg", "hua-she-tian-zu/3-tian.svg", "hua-she-tian-zu/4-zu.svg"] },
+    { "idiom": "守株待兔", "images": ["shou-zhu-dai-tu/1-shou.svg", "shou-zhu-dai-tu/2-zhu.svg", "shou-zhu-dai-tu/3-dai.svg", "shou-zhu-dai-tu/4-tu.svg"] },
+    { "idiom": "亡羊补牢", "images": ["wang-yang-bu-lao/1-wang.svg", "wang-yang-bu-lao/2-yang.svg", "wang-yang-bu-lao/3-bu.svg", "wang-yang-bu-lao/4-lao.svg"] },
+    { "idiom": "掩耳盗铃", "images": ["yan-er-dao-ling/1-yan.svg", "yan-er-dao-ling/2-er.svg", "yan-er-dao-ling/3-dao.svg", "yan-er-dao-ling/4-ling.svg"] },
+    { "idiom": "井底之蛙", "images": ["jing-di-zhi-wa/1-jing.svg", "jing-di-zhi-wa/2-di.svg", "jing-di-zhi-wa/3-zhi.svg", "jing-di-zhi-wa/4-wa.svg"] },
+    { "idiom": "愚公移山", "images": ["yu-gong-yi-shan/1-yu.svg", "yu-gong-yi-shan/2-gong.svg", "yu-gong-yi-shan/3-yi.svg", "yu-gong-yi-shan/4-shan.svg"] },
+    { "idiom": "刻舟求剑", "images": ["ke-zhou-qiu-jian/1-ke.svg", "ke-zhou-qiu-jian/2-zhou.svg", "ke-zhou-qiu-jian/3-qiu.svg", "ke-zhou-qiu-jian/4-jian.svg"] },
+    { "idiom": "杯弓蛇影", "images": ["bei-gong-she-ying/1-bei.svg", "bei-gong-she-ying/2-gong.svg", "bei-gong-she-ying/3-she.svg", "bei-gong-she-ying/4-ying.svg"] }
+  ]
+}

@@ -1,0 +1,60 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+use Crastlin\GvCode\MaterialGenerator;
+
+$autoloads = array_filter([
+    $GLOBALS['_composer_autoload_path'] ?? null,
+    __DIR__ . '/../../../autoload.php',
+    __DIR__ . '/../vendor/autoload.php',
+    (getcwd() ?: '') . '/vendor/autoload.php',
+]);
+foreach ($autoloads as $file) {
+    if (is_string($file) && is_file($file)) {
+        require $file;
+        break;
+    }
+}
+if (!class_exists(MaterialGenerator::class)) {
+    fwrite(STDERR, "[ERROR] 未找到 Composer 自动加载文件，请先运行 composer install 或在 Laravel 项目 vendor/bin 下执行。\n");
+    exit(1);
+}
+
+$args = array_slice($argv, 1);
+$options = ['secret-env' => 'CAPTCHA_SECRET', 'image-base-url' => '/idioms', 'copies' => '1', 'distractors' => '2'];
+$flags = ['force' => false, 'allow-web-root' => false];
+try {
+    for ($i = 0, $n = count($args); $i < $n; $i++) {
+        $name = $args[$i];
+        if (str_starts_with($name, '--')) {
+            $key = substr($name, 2);
+            if (array_key_exists($key, $flags)) {
+                $flags[$key] = true;
+                continue;
+            }
+            $value = $args[++$i] ?? null;
+            if ($value === null) {
+                throw new InvalidArgumentException("选项 --{$key} 缺少参数");
+            }
+            $options[$key] = $value;
+            continue;
+        }
+        if (str_starts_with($name, '-')) {
+            throw new InvalidArgumentException("未知选项 {$name}");
+        }
+        $options[isset($options['input']) ? 'output' : 'input'] = $name;
+    }
+    if (!isset($options['input'], $options['output'])) {
+        throw new InvalidArgumentException('必须提供 --input 与 --output');
+    }
+    $generator = new MaterialGenerator();
+    $document = $generator->generate(array_merge($options, $flags));
+    $generator->write((string) $options['output'], $document, $flags['force'], $flags['allow-web-root']);
+} catch (Throwable $e) {
+    fwrite(STDERR, '[ERROR] ' . $e->getMessage() . PHP_EOL);
+    exit(1);
+}
+
+printf("[OK] 已写入 %s（%d 条挑战，%d 个成语）\n", $options['output'], count($document['items']), $document['idiomCount']);
