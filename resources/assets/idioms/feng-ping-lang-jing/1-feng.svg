@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#f8f4ea"/>
+  <path d="M22 59 q0 4 45 3" stroke="#e3d3b3" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M48 53 q6 23 8 -15" stroke="#e3d3b3" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M24 17 q-24 -21 3 -14" stroke="#e3d3b3" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M28 106 q-16 13 52 3" stroke="#e3d3b3" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(0.3 60 60)">
+    <text x="60" y="57" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', KaiTi, sans-serif" font-size="70" fill="#5b3a1f">风</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#e3d3b3"/>
+</svg>

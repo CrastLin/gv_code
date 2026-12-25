@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#f8f4ea"/>
+  <path d="M39 80 q18 -5 7 2" stroke="#e3d3b3" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M68 84 q8 -12 35 11" stroke="#e3d3b3" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M12 8 q3 -12 8 5" stroke="#e3d3b3" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M58 87 q-1 13 26 -3" stroke="#e3d3b3" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(-3.3 60 60)">
+    <text x="60" y="62" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', KaiTi, sans-serif" font-size="71" fill="#5b3a1f">吐</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#e3d3b3"/>
+</svg>

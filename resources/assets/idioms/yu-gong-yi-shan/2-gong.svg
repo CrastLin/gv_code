@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
-  <rect width="120" height="120" rx="10" fill="#eef3f6"/>
-  <path d="M39 46 q-1 -12 43 -11" stroke="#b8ccd6" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M51 96 q11 -15 32 3" stroke="#b8ccd6" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M90 79 q16 15 39 -14" stroke="#b8ccd6" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M44 57 q20 28 46 19" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M33 68 q5 12 54 15" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/>
-  <g transform="rotate(-2 60 60)">
-    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="76" fill="#1f4e5f">公</text>
+  <rect width="120" height="120" rx="10" fill="#f7f2e8"/>
+  <path d="M87 23 q-9 11 4 6" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M81 17 q22 -1 7 5" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M81 30 q7 -14 44 13" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M86 50 q24 -22 29 2" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(2.5 60 60)">
+    <text x="60" y="59" text-anchor="middle" dominant-baseline="central" font-family="'STFangsong', FangSong, KaiTi, serif" font-size="71" fill="#2a2622">公</text>
   </g>
-  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#b8ccd6"/>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#d9c7a7"/>
 </svg>

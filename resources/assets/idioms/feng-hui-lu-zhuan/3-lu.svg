@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#f7f2e8"/>
+  <path d="M17 91 q19 -23 4 14" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M85 77 q3 -15 52 -11" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M68 68 q2 -23 16 16" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M14 113 q13 -23 50 0" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(-8.1 60 60)">
+    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', KaiTi, sans-serif" font-size="79" fill="#2a2622">路</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#d9c7a7"/>
+</svg>

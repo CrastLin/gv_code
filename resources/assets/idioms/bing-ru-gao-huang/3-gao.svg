@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#f8f4ea"/>
+  <path d="M94 97 q17 -1 16 -17" stroke="#e3d3b3" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M57 73 q0 5 36 -3" stroke="#e3d3b3" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M94 70 q-22 -8 41 -8" stroke="#e3d3b3" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M36 33 q14 15 2 7" stroke="#e3d3b3" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(2.6 60 60)">
+    <text x="60" y="57" text-anchor="middle" dominant-baseline="central" font-family="'STSong', SimSun, KaiTi, serif" font-size="73" fill="#5b3a1f">膏</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#e3d3b3"/>
+</svg>

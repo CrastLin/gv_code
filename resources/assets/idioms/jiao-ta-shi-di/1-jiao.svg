@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#eef4f8"/>
+  <path d="M14 32 q12 -5 45 -12" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M23 109 q-12 21 25 8" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M92 54 q-19 -2 27 -11" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M103 110 q4 -10 8 4" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(-2.0 60 60)">
+    <text x="60" y="63" text-anchor="middle" dominant-baseline="central" font-family="'STSong', SimSun, KaiTi, serif" font-size="77" fill="#1f4e5f">脚</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#b8ccd6"/>
+</svg>

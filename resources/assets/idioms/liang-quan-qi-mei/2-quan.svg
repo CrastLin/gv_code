@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#f8efec"/>
+  <path d="M34 71 q-11 7 6 10" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M53 48 q-12 15 40 -17" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M60 9 q-2 15 24 6" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M74 70 q0 -22 1 13" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(-2.8 60 60)">
+    <text x="60" y="63" text-anchor="middle" dominant-baseline="central" font-family="'STFangsong', FangSong, KaiTi, serif" font-size="75" fill="#7a2e22">全</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#e0c5ba"/>
+</svg>

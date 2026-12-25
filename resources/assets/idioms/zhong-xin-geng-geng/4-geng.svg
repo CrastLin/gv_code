@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#f7f2e8"/>
+  <path d="M39 20 q-6 -17 54 5" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M43 79 q16 -8 35 -6" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M34 9 q-24 23 11 -6" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M59 63 q-23 8 7 -14" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(-8.0 60 60)">
+    <text x="60" y="57" text-anchor="middle" dominant-baseline="central" font-family="'STSong', SimSun, KaiTi, serif" font-size="72" fill="#2a2622">耿</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#d9c7a7"/>
+</svg>

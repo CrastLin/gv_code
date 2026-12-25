@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#f3f1f8"/>
+  <path d="M38 83 q-13 -11 24 11" stroke="#cbc5e0" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M64 42 q8 -20 26 -16" stroke="#cbc5e0" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M63 90 q20 15 14 16" stroke="#cbc5e0" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M110 44 q-22 -15 4 11" stroke="#cbc5e0" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(-3.7 60 60)">
+    <text x="60" y="58" text-anchor="middle" dominant-baseline="central" font-family="'STSong', SimSun, KaiTi, serif" font-size="71" fill="#3a3163">股</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#cbc5e0"/>
+</svg>

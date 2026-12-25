@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
+  <rect width="120" height="120" rx="10" fill="#eff6ef"/>
+  <path d="M48 85 q-7 -8 0 -6" stroke="#c3d8c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M61 98 q4 10 14 16" stroke="#c3d8c5" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M111 18 q-3 21 55 1" stroke="#c3d8c5" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M94 36 q-23 11 42 -17" stroke="#c3d8c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(-4.4 60 60)">
+    <text x="60" y="62" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', KaiTi, sans-serif" font-size="78" fill="#2f5d3a">知</text>
+  </g>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#c3d8c5"/>
+</svg>

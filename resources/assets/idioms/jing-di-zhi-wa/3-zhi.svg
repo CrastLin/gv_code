@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
-  <rect width="120" height="120" rx="10" fill="#f1f5ee"/>
-  <path d="M0 107 q16 22 52 6" stroke="#c3d4c5" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M92 8 q-17 1 64 15" stroke="#c3d4c5" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M6 33 q6 12 13 15" stroke="#c3d4c5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M118 49 q-2 22 20 -14" stroke="#c3d4c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M118 106 q8 -19 47 -6" stroke="#c3d4c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
-  <g transform="rotate(0 60 60)">
-    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="76" fill="#2f5d3a">之</text>
+  <rect width="120" height="120" rx="10" fill="#f8efec"/>
+  <path d="M90 93 q6 20 37 -12" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M87 54 q0 -13 2 10" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M83 104 q-5 -16 36 -12" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M83 112 q-2 23 7 -5" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(8.0 60 60)">
+    <text x="60" y="59" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="76" fill="#7a2e22">之</text>
   </g>
-  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#c3d4c5"/>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#e0c5ba"/>
 </svg>

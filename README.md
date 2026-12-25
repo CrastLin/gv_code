@@ -18,14 +18,20 @@
 
 ## 1. 安装
 
-尚未提交到 Packagist 时，可直接通过 GitHub VCS 源安装（在你的 Laravel 项目 `composer.json` 中加入 `repositories`）：
+已通过 Packagist 发布，直接在 Laravel 项目中执行（`v1.1.0` 起附带 300 常用成语题库与干扰字同字保护）：
+
+```bash
+composer require crastlin/gv-code:^1.1
+```
+
+若希望直接从 GitHub 源码安装或跟踪开发分支，也可以额外声明 VCS 源（在你的 Laravel 项目 `composer.json` 中加入 `repositories`）：
 
 ```bash
 composer config repositories.gv-code vcs https://github.com/CrastLin/gv_code.git
 composer require crastlin/gv-code
 ```
 
-若已发布到 Packagist，直接执行 `composer require crastlin/gv-code` 即可。Laravel 包自动发现会自动注册 `Crastlin\GvCode\CaptchaServiceProvider`。
+Laravel 包自动发现会自动注册 `Crastlin\GvCode\CaptchaServiceProvider`。
 
 ## 2. 配置密钥与缓存
 
@@ -78,12 +84,35 @@ php artisan vendor:publish --tag=captcha-config
 }
 ```
 
-**快速本地联调（使用包内占位图与样例题库，仅供测试）：**
+**快速本地联调（使用包内占位图与题库，仅供测试）：**
+
+包内提供两套题库与配套的 1200 个占位 SVG 字图（浅色纸底 + 多墨色/多字体变化）：
+
+- `idioms.sample.json`：8 个示例成语（32 个字图）。
+- `idioms.common.json`：**300 个常用四字成语**（693 个不重复汉字、1200 个字图），适合较大池子与演示环境。
 
 ```bash
-php artisan vendor:publish --tag=captcha-assets     # 发布占位 SVG 字图到 public/idioms
-php artisan vendor:publish --tag=captcha-materials  # 发布样例题库到 storage/app/captcha/idioms.sample.json
-php artisan captcha:generate-materials --input=storage/app/captcha/idioms.sample.json --copies=10 --distractors=2 --force
+php artisan vendor:publish --tag=captcha-assets     # 发布占位 SVG 字图到 public/idioms（含 300 成语全套字图）
+php artisan vendor:publish --tag=captcha-materials  # 发布样例题库与 300 常用成语题库到 storage/app/captcha/
+
+# 使用 300 常用成语库生成素材（每条成语 10 份副本，共 3000 条挑战；每条 4 个答案字 + 2 个干扰字）
+php artisan captcha:generate-materials \
+  --input=storage/app/captcha/idioms.common.json \
+  --copies=10 --distractors=2 --force
+```
+
+**干扰项同字保护：** 校验按 `tileId` 精确比对。生成素材时 `MaterialGenerator` 会自动从干扰池中剔除与目标成语**含相同汉字**的图块，并保证同一题目的干扰字互不重复，避免用户点了视觉同字的干扰项却判错。若自定义题库很小、可用汉字不足，`distractors` 会相应减少（答案字数量不受影响）。
+
+**用 `make-placeholders.js` 自行生成占位字图：**
+
+```bash
+# 默认生成 idioms.sample.json 对应的字图到 resources/assets/idioms
+node vendor/crastlin/gv-code/resources/materials/make-placeholders.js
+
+# 指定题库与输出目录（--out 指向包含各成语子目录的 idioms 根目录）
+node vendor/crastlin/gv-code/resources/materials/make-placeholders.js \
+  --input=/path/to/idioms.json \
+  --out=/path/to/public/idioms
 ```
 
 > 生产环境请使用自己的手写/加扰字图与足量成语题库，将图片放到 `public/idioms/...` 对应位置（或用 `--image-base-url` 指定前缀）。占位 SVG 文本图可被 OCR 识别，不可直接用于生产。

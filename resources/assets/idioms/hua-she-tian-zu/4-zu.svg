@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
-  <rect width="120" height="120" rx="10" fill="#eef3f6"/>
-  <path d="M39 39 q22 -9 30 6" stroke="#b8ccd6" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M91 113 q-8 20 39 -14" stroke="#b8ccd6" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M70 52 q-11 -19 66 17" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M0 101 q12 -27 6 19" stroke="#b8ccd6" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M81 74 q-30 -26 2 -5" stroke="#b8ccd6" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
-  <g transform="rotate(-3 60 60)">
-    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="76" fill="#1f4e5f">足</text>
+  <rect width="120" height="120" rx="10" fill="#f7f2e8"/>
+  <path d="M35 107 q-25 24 15 -6" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M74 27 q-23 -5 25 14" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M79 42 q-5 14 14 -13" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M49 84 q23 24 46 8" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(6.8 60 60)">
+    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="'STFangsong', FangSong, KaiTi, serif" font-size="79" fill="#2a2622">足</text>
   </g>
-  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#b8ccd6"/>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#d9c7a7"/>
 </svg>

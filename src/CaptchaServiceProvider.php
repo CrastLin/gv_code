@@ -72,6 +72,7 @@ final class CaptchaServiceProvider extends ServiceProvider
 
             $this->publishes([
                 __DIR__ . '/../resources/materials/idioms.sample.json' => storage_path('app/captcha/idioms.sample.json'),
+                __DIR__ . '/../resources/materials/idioms.common.json' => storage_path('app/captcha/idioms.common.json'),
             ], 'captcha-materials');
         }
     }

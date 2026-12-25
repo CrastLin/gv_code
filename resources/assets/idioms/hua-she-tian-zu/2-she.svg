@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
-  <rect width="120" height="120" rx="10" fill="#f1f5ee"/>
-  <path d="M94 24 q17 27 15 2" stroke="#c3d4c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M113 90 q9 -19 56 12" stroke="#c3d4c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M114 54 q25 15 53 18" stroke="#c3d4c5" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M2 12 q-24 14 35 3" stroke="#c3d4c5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M27 8 q-6 -15 43 -8" stroke="#c3d4c5" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/>
-  <g transform="rotate(-5 60 60)">
-    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="76" fill="#2f5d3a">蛇</text>
+  <rect width="120" height="120" rx="10" fill="#eff6ef"/>
+  <path d="M28 59 q17 18 54 10" stroke="#c3d8c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M102 68 q-20 -25 32 7" stroke="#c3d8c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M75 94 q-23 -13 1 -11" stroke="#c3d8c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M35 14 q15 10 26 4" stroke="#c3d8c5" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(2.4 60 60)">
+    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="70" fill="#2f5d3a">蛇</text>
   </g>
-  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#c3d4c5"/>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#c3d8c5"/>
 </svg>

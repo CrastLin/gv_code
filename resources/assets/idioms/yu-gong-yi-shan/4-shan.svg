@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
-  <rect width="120" height="120" rx="10" fill="#eef3f6"/>
-  <path d="M28 5 q16 2 57 8" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M22 77 q-5 -21 61 5" stroke="#b8ccd6" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M98 73 q21 3 58 18" stroke="#b8ccd6" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M15 97 q-5 -21 49 -10" stroke="#b8ccd6" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M82 3 q-9 25 54 18" stroke="#b8ccd6" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/>
-  <g transform="rotate(1 60 60)">
-    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="76" fill="#1f4e5f">山</text>
+  <rect width="120" height="120" rx="10" fill="#f8efec"/>
+  <path d="M13 54 q-14 -4 18 7" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M27 111 q8 -10 48 -15" stroke="#e0c5ba" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M102 18 q8 -10 2 15" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M80 38 q-11 15 13 -1" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(7.3 60 60)">
+    <text x="60" y="63" text-anchor="middle" dominant-baseline="central" font-family="'STSong', SimSun, KaiTi, serif" font-size="79" fill="#7a2e22">山</text>
   </g>
-  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#b8ccd6"/>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#e0c5ba"/>
 </svg>

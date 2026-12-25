@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="占位字图">
-  <rect width="120" height="120" rx="10" fill="#f6f1e7"/>
-  <path d="M3 13 q5 -22 28 15" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M103 71 q-29 -6 45 3" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M40 17 q-19 16 46 -4" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M15 84 q20 -17 51 18" stroke="#d9c7a7" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/><path d="M96 7 q-8 -26 49 -4" stroke="#d9c7a7" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/>
-  <g transform="rotate(5 60 60)">
-    <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="76" fill="#8a3324">盗</text>
+  <rect width="120" height="120" rx="10" fill="#f8efec"/>
+  <path d="M105 61 q-4 18 24 -17" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M94 74 q-10 -24 0 14" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M49 102 q24 -1 38 -6" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/><path d="M28 80 q8 -14 52 8" stroke="#e0c5ba" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <g transform="rotate(3.4 60 60)">
+    <text x="60" y="61" text-anchor="middle" dominant-baseline="central" font-family="KaiTi, STKaiti, 'Noto Serif SC', serif" font-size="71" fill="#7a2e22">盗</text>
   </g>
-  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#d9c7a7"/>
+  <rect x="0.5" y="0.5" width="119" height="119" rx="10" fill="none" stroke="#e0c5ba"/>
 </svg>

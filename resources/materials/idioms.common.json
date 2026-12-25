@@ -1,0 +1,2705 @@
+{
+  "_comment": "常用成语题库（300 个高频四字成语）：idioms[].idiom 为成语，images[i] 为第 i 个字的图片相对路径（相对 --image-base-url）。配套占位字图位于 resources/assets/idioms。",
+  "idioms": [
+    {
+      "idiom": "画蛇添足",
+      "images": [
+        "hua-she-tian-zu/1-hua.svg",
+        "hua-she-tian-zu/2-she.svg",
+        "hua-she-tian-zu/3-tian.svg",
+        "hua-she-tian-zu/4-zu.svg"
+      ]
+    },
+    {
+      "idiom": "守株待兔",
+      "images": [
+        "shou-zhu-dai-tu/1-shou.svg",
+        "shou-zhu-dai-tu/2-zhu.svg",
+        "shou-zhu-dai-tu/3-dai.svg",
+        "shou-zhu-dai-tu/4-tu.svg"
+      ]
+    },
+    {
+      "idiom": "亡羊补牢",
+      "images": [
+        "wang-yang-bu-lao/1-wang.svg",
+        "wang-yang-bu-lao/2-yang.svg",
+        "wang-yang-bu-lao/3-bu.svg",
+        "wang-yang-bu-lao/4-lao.svg"
+      ]
+    },
+    {
+      "idiom": "掩耳盗铃",
+      "images": [
+        "yan-er-dao-ling/1-yan.svg",
+        "yan-er-dao-ling/2-er.svg",
+        "yan-er-dao-ling/3-dao.svg",
+        "yan-er-dao-ling/4-ling.svg"
+      ]
+    },
+    {
+      "idiom": "井底之蛙",
+      "images": [
+        "jing-di-zhi-wa/1-jing.svg",
+        "jing-di-zhi-wa/2-di.svg",
+        "jing-di-zhi-wa/3-zhi.svg",
+        "jing-di-zhi-wa/4-wa.svg"
+      ]
+    },
+    {
+      "idiom": "愚公移山",
+      "images": [
+        "yu-gong-yi-shan/1-yu.svg",
+        "yu-gong-yi-shan/2-gong.svg",
+        "yu-gong-yi-shan/3-yi.svg",
+        "yu-gong-yi-shan/4-shan.svg"
+      ]
+    },
+    {
+      "idiom": "刻舟求剑",
+      "images": [
+        "ke-zhou-qiu-jian/1-ke.svg",
+        "ke-zhou-qiu-jian/2-zhou.svg",
+        "ke-zhou-qiu-jian/3-qiu.svg",
+        "ke-zhou-qiu-jian/4-jian.svg"
+      ]
+    },
+    {
+      "idiom": "杯弓蛇影",
+      "images": [
+        "bei-gong-she-ying/1-bei.svg",
+        "bei-gong-she-ying/2-gong.svg",
+        "bei-gong-she-ying/3-she.svg",
+        "bei-gong-she-ying/4-ying.svg"
+      ]
+    },
+    {
+      "idiom": "狐假虎威",
+      "images": [
+        "hu-jia-hu-wei/1-hu.svg",
+        "hu-jia-hu-wei/2-jia.svg",
+        "hu-jia-hu-wei/3-hu.svg",
+        "hu-jia-hu-wei/4-wei.svg"
+      ]
+    },
+    {
+      "idiom": "拔苗助长",
+      "images": [
+        "ba-miao-zhu-zhang/1-ba.svg",
+        "ba-miao-zhu-zhang/2-miao.svg",
+        "ba-miao-zhu-zhang/3-zhu.svg",
+        "ba-miao-zhu-zhang/4-zhang.svg"
+      ]
+    },
+    {
+      "idiom": "南辕北辙",
+      "images": [
+        "nan-yuan-bei-zhe/1-nan.svg",
+        "nan-yuan-bei-zhe/2-yuan.svg",
+        "nan-yuan-bei-zhe/3-bei.svg",
+        "nan-yuan-bei-zhe/4-zhe.svg"
+      ]
+    },
+    {
+      "idiom": "自相矛盾",
+      "images": [
+        "zi-xiang-mao-dun/1-zi.svg",
+        "zi-xiang-mao-dun/2-xiang.svg",
+        "zi-xiang-mao-dun/3-mao.svg",
+        "zi-xiang-mao-dun/4-dun.svg"
+      ]
+    },
+    {
+      "idiom": "滥竽充数",
+      "images": [
+        "lan-yu-chong-shu/1-lan.svg",
+        "lan-yu-chong-shu/2-yu.svg",
+        "lan-yu-chong-shu/3-chong.svg",
+        "lan-yu-chong-shu/4-shu.svg"
+      ]
+    },
+    {
+      "idiom": "叶公好龙",
+      "images": [
+        "ye-gong-hao-long/1-ye.svg",
+        "ye-gong-hao-long/2-gong.svg",
+        "ye-gong-hao-long/3-hao.svg",
+        "ye-gong-hao-long/4-long.svg"
+      ]
+    },
+    {
+      "idiom": "买椟还珠",
+      "images": [
+        "mai-du-huan-zhu/1-mai.svg",
+        "mai-du-huan-zhu/2-du.svg",
+        "mai-du-huan-zhu/3-huan.svg",
+        "mai-du-huan-zhu/4-zhu.svg"
+      ]
+    },
+    {
+      "idiom": "塞翁失马",
+      "images": [
+        "sai-weng-shi-ma/1-sai.svg",
+        "sai-weng-shi-ma/2-weng.svg",
+        "sai-weng-shi-ma/3-shi.svg",
+        "sai-weng-shi-ma/4-ma.svg"
+      ]
+    },
+    {
+      "idiom": "黔驴技穷",
+      "images": [
+        "qian-lv-ji-qiong/1-qian.svg",
+        "qian-lv-ji-qiong/2-lv.svg",
+        "qian-lv-ji-qiong/3-ji.svg",
+        "qian-lv-ji-qiong/4-qiong.svg"
+      ]
+    },
+    {
+      "idiom": "东施效颦",
+      "images": [
+        "dong-shi-xiao-pin/1-dong.svg",
+        "dong-shi-xiao-pin/2-shi.svg",
+        "dong-shi-xiao-pin/3-xiao.svg",
+        "dong-shi-xiao-pin/4-pin.svg"
+      ]
+    },
+    {
+      "idiom": "邯郸学步",
+      "images": [
+        "han-dan-xue-bu/1-han.svg",
+        "han-dan-xue-bu/2-dan.svg",
+        "han-dan-xue-bu/3-xue.svg",
+        "han-dan-xue-bu/4-bu.svg"
+      ]
+    },
+    {
+      "idiom": "夸父逐日",
+      "images": [
+        "kua-fu-zhu-ri/1-kua.svg",
+        "kua-fu-zhu-ri/2-fu.svg",
+        "kua-fu-zhu-ri/3-zhu.svg",
+        "kua-fu-zhu-ri/4-ri.svg"
+      ]
+    },
+    {
+      "idiom": "精卫填海",
+      "images": [
+        "jing-wei-tian-hai/1-jing.svg",
+        "jing-wei-tian-hai/2-wei.svg",
+        "jing-wei-tian-hai/3-tian.svg",
+        "jing-wei-tian-hai/4-hai.svg"
+      ]
+    },
+    {
+      "idiom": "八仙过海",
+      "images": [
+        "ba-xian-guo-hai/1-ba.svg",
+        "ba-xian-guo-hai/2-xian.svg",
+        "ba-xian-guo-hai/3-guo.svg",
+        "ba-xian-guo-hai/4-hai.svg"
+      ]
+    },
+    {
+      "idiom": "盲人摸象",
+      "images": [
+        "mang-ren-mo-xiang/1-mang.svg",
+        "mang-ren-mo-xiang/2-ren.svg",
+        "mang-ren-mo-xiang/3-mo.svg",
+        "mang-ren-mo-xiang/4-xiang.svg"
+      ]
+    },
+    {
+      "idiom": "对牛弹琴",
+      "images": [
+        "dui-niu-tan-qin/1-dui.svg",
+        "dui-niu-tan-qin/2-niu.svg",
+        "dui-niu-tan-qin/3-tan.svg",
+        "dui-niu-tan-qin/4-qin.svg"
+      ]
+    },
+    {
+      "idiom": "狼吞虎咽",
+      "images": [
+        "lang-tun-hu-yan/1-lang.svg",
+        "lang-tun-hu-yan/2-tun.svg",
+        "lang-tun-hu-yan/3-hu.svg",
+        "lang-tun-hu-yan/4-yan.svg"
+      ]
+    },
+    {
+      "idiom": "狐朋狗友",
+      "images": [
+        "hu-peng-gou-you/1-hu.svg",
+        "hu-peng-gou-you/2-peng.svg",
+        "hu-peng-gou-you/3-gou.svg",
+        "hu-peng-gou-you/4-you.svg"
+      ]
+    },
+    {
+      "idiom": "鸡犬不宁",
+      "images": [
+        "ji-quan-bu-ning/1-ji.svg",
+        "ji-quan-bu-ning/2-quan.svg",
+        "ji-quan-bu-ning/3-bu.svg",
+        "ji-quan-bu-ning/4-ning.svg"
+      ]
+    },
+    {
+      "idiom": "指鹿为马",
+      "images": [
+        "zhi-lu-wei-ma/1-zhi.svg",
+        "zhi-lu-wei-ma/2-lu.svg",
+        "zhi-lu-wei-ma/3-wei.svg",
+        "zhi-lu-wei-ma/4-ma.svg"
+      ]
+    },
+    {
+      "idiom": "望梅止渴",
+      "images": [
+        "wang-mei-zhi-ke/1-wang.svg",
+        "wang-mei-zhi-ke/2-mei.svg",
+        "wang-mei-zhi-ke/3-zhi.svg",
+        "wang-mei-zhi-ke/4-ke.svg"
+      ]
+    },
+    {
+      "idiom": "朝三暮四",
+      "images": [
+        "zhao-san-mu-si/1-zhao.svg",
+        "zhao-san-mu-si/2-san.svg",
+        "zhao-san-mu-si/3-mu.svg",
+        "zhao-san-mu-si/4-si.svg"
+      ]
+    },
+    {
+      "idiom": "三人成虎",
+      "images": [
+        "san-ren-cheng-hu/1-san.svg",
+        "san-ren-cheng-hu/2-ren.svg",
+        "san-ren-cheng-hu/3-cheng.svg",
+        "san-ren-cheng-hu/4-hu.svg"
+      ]
+    },
+    {
+      "idiom": "病入膏肓",
+      "images": [
+        "bing-ru-gao-huang/1-bing.svg",
+        "bing-ru-gao-huang/2-ru.svg",
+        "bing-ru-gao-huang/3-gao.svg",
+        "bing-ru-gao-huang/4-huang.svg"
+      ]
+    },
+    {
+      "idiom": "讳疾忌医",
+      "images": [
+        "hui-ji-ji-yi/1-hui.svg",
+        "hui-ji-ji-yi/2-ji.svg",
+        "hui-ji-ji-yi/3-ji.svg",
+        "hui-ji-ji-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "纸上谈兵",
+      "images": [
+        "zhi-shang-tan-bing/1-zhi.svg",
+        "zhi-shang-tan-bing/2-shang.svg",
+        "zhi-shang-tan-bing/3-tan.svg",
+        "zhi-shang-tan-bing/4-bing.svg"
+      ]
+    },
+    {
+      "idiom": "完璧归赵",
+      "images": [
+        "wan-bi-gui-zhao/1-wan.svg",
+        "wan-bi-gui-zhao/2-bi.svg",
+        "wan-bi-gui-zhao/3-gui.svg",
+        "wan-bi-gui-zhao/4-zhao.svg"
+      ]
+    },
+    {
+      "idiom": "负荆请罪",
+      "images": [
+        "fu-jing-qing-zui/1-fu.svg",
+        "fu-jing-qing-zui/2-jing.svg",
+        "fu-jing-qing-zui/3-qing.svg",
+        "fu-jing-qing-zui/4-zui.svg"
+      ]
+    },
+    {
+      "idiom": "毛遂自荐",
+      "images": [
+        "mao-sui-zi-jian/1-mao.svg",
+        "mao-sui-zi-jian/2-sui.svg",
+        "mao-sui-zi-jian/3-zi.svg",
+        "mao-sui-zi-jian/4-jian.svg"
+      ]
+    },
+    {
+      "idiom": "卧薪尝胆",
+      "images": [
+        "wo-xin-chang-dan/1-wo.svg",
+        "wo-xin-chang-dan/2-xin.svg",
+        "wo-xin-chang-dan/3-chang.svg",
+        "wo-xin-chang-dan/4-dan.svg"
+      ]
+    },
+    {
+      "idiom": "破釜沉舟",
+      "images": [
+        "po-fu-chen-zhou/1-po.svg",
+        "po-fu-chen-zhou/2-fu.svg",
+        "po-fu-chen-zhou/3-chen.svg",
+        "po-fu-chen-zhou/4-zhou.svg"
+      ]
+    },
+    {
+      "idiom": "四面楚歌",
+      "images": [
+        "si-mian-chu-ge/1-si.svg",
+        "si-mian-chu-ge/2-mian.svg",
+        "si-mian-chu-ge/3-chu.svg",
+        "si-mian-chu-ge/4-ge.svg"
+      ]
+    },
+    {
+      "idiom": "一饭千金",
+      "images": [
+        "yi-fan-qian-jin/1-yi.svg",
+        "yi-fan-qian-jin/2-fan.svg",
+        "yi-fan-qian-jin/3-qian.svg",
+        "yi-fan-qian-jin/4-jin.svg"
+      ]
+    },
+    {
+      "idiom": "约法三章",
+      "images": [
+        "yue-fa-san-zhang/1-yue.svg",
+        "yue-fa-san-zhang/2-fa.svg",
+        "yue-fa-san-zhang/3-san.svg",
+        "yue-fa-san-zhang/4-zhang.svg"
+      ]
+    },
+    {
+      "idiom": "三顾茅庐",
+      "images": [
+        "san-gu-mao-lu/1-san.svg",
+        "san-gu-mao-lu/2-gu.svg",
+        "san-gu-mao-lu/3-mao.svg",
+        "san-gu-mao-lu/4-lu.svg"
+      ]
+    },
+    {
+      "idiom": "草船借箭",
+      "images": [
+        "cao-chuan-jie-jian/1-cao.svg",
+        "cao-chuan-jie-jian/2-chuan.svg",
+        "cao-chuan-jie-jian/3-jie.svg",
+        "cao-chuan-jie-jian/4-jian.svg"
+      ]
+    },
+    {
+      "idiom": "桃园结义",
+      "images": [
+        "tao-yuan-jie-yi/1-tao.svg",
+        "tao-yuan-jie-yi/2-yuan.svg",
+        "tao-yuan-jie-yi/3-jie.svg",
+        "tao-yuan-jie-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "如鱼得水",
+      "images": [
+        "ru-yu-de-shui/1-ru.svg",
+        "ru-yu-de-shui/2-yu.svg",
+        "ru-yu-de-shui/3-de.svg",
+        "ru-yu-de-shui/4-shui.svg"
+      ]
+    },
+    {
+      "idiom": "乐不思蜀",
+      "images": [
+        "le-bu-si-shu/1-le.svg",
+        "le-bu-si-shu/2-bu.svg",
+        "le-bu-si-shu/3-si.svg",
+        "le-bu-si-shu/4-shu.svg"
+      ]
+    },
+    {
+      "idiom": "才高八斗",
+      "images": [
+        "cai-gao-ba-dou/1-cai.svg",
+        "cai-gao-ba-dou/2-gao.svg",
+        "cai-gao-ba-dou/3-ba.svg",
+        "cai-gao-ba-dou/4-dou.svg"
+      ]
+    },
+    {
+      "idiom": "凿壁偷光",
+      "images": [
+        "zao-bi-tou-guang/1-zao.svg",
+        "zao-bi-tou-guang/2-bi.svg",
+        "zao-bi-tou-guang/3-tou.svg",
+        "zao-bi-tou-guang/4-guang.svg"
+      ]
+    },
+    {
+      "idiom": "囊萤映雪",
+      "images": [
+        "nang-ying-ying-xue/1-nang.svg",
+        "nang-ying-ying-xue/2-ying.svg",
+        "nang-ying-ying-xue/3-ying.svg",
+        "nang-ying-ying-xue/4-xue.svg"
+      ]
+    },
+    {
+      "idiom": "悬梁刺股",
+      "images": [
+        "xuan-liang-ci-gu/1-xuan.svg",
+        "xuan-liang-ci-gu/2-liang.svg",
+        "xuan-liang-ci-gu/3-ci.svg",
+        "xuan-liang-ci-gu/4-gu.svg"
+      ]
+    },
+    {
+      "idiom": "闻鸡起舞",
+      "images": [
+        "wen-ji-qi-wu/1-wen.svg",
+        "wen-ji-qi-wu/2-ji.svg",
+        "wen-ji-qi-wu/3-qi.svg",
+        "wen-ji-qi-wu/4-wu.svg"
+      ]
+    },
+    {
+      "idiom": "程门立雪",
+      "images": [
+        "cheng-men-li-xue/1-cheng.svg",
+        "cheng-men-li-xue/2-men.svg",
+        "cheng-men-li-xue/3-li.svg",
+        "cheng-men-li-xue/4-xue.svg"
+      ]
+    },
+    {
+      "idiom": "韦编三绝",
+      "images": [
+        "wei-bian-san-jue/1-wei.svg",
+        "wei-bian-san-jue/2-bian.svg",
+        "wei-bian-san-jue/3-san.svg",
+        "wei-bian-san-jue/4-jue.svg"
+      ]
+    },
+    {
+      "idiom": "牛角挂书",
+      "images": [
+        "niu-jiao-gua-shu/1-niu.svg",
+        "niu-jiao-gua-shu/2-jiao.svg",
+        "niu-jiao-gua-shu/3-gua.svg",
+        "niu-jiao-gua-shu/4-shu.svg"
+      ]
+    },
+    {
+      "idiom": "映雪囊萤",
+      "images": [
+        "ying-xue-nang-ying/1-ying.svg",
+        "ying-xue-nang-ying/2-xue.svg",
+        "ying-xue-nang-ying/3-nang.svg",
+        "ying-xue-nang-ying/4-ying.svg"
+      ]
+    },
+    {
+      "idiom": "手不释卷",
+      "images": [
+        "shou-bu-shi-juan/1-shou.svg",
+        "shou-bu-shi-juan/2-bu.svg",
+        "shou-bu-shi-juan/3-shi.svg",
+        "shou-bu-shi-juan/4-juan.svg"
+      ]
+    },
+    {
+      "idiom": "枕戈待旦",
+      "images": [
+        "zhen-ge-dai-dan/1-zhen.svg",
+        "zhen-ge-dai-dan/2-ge.svg",
+        "zhen-ge-dai-dan/3-dai.svg",
+        "zhen-ge-dai-dan/4-dan.svg"
+      ]
+    },
+    {
+      "idiom": "中流击楫",
+      "images": [
+        "zhong-liu-ji-ji/1-zhong.svg",
+        "zhong-liu-ji-ji/2-liu.svg",
+        "zhong-liu-ji-ji/3-ji.svg",
+        "zhong-liu-ji-ji/4-ji.svg"
+      ]
+    },
+    {
+      "idiom": "风声鹤唳",
+      "images": [
+        "feng-sheng-he-li/1-feng.svg",
+        "feng-sheng-he-li/2-sheng.svg",
+        "feng-sheng-he-li/3-he.svg",
+        "feng-sheng-he-li/4-li.svg"
+      ]
+    },
+    {
+      "idiom": "草木皆兵",
+      "images": [
+        "cao-mu-jie-bing/1-cao.svg",
+        "cao-mu-jie-bing/2-mu.svg",
+        "cao-mu-jie-bing/3-jie.svg",
+        "cao-mu-jie-bing/4-bing.svg"
+      ]
+    },
+    {
+      "idiom": "投鞭断流",
+      "images": [
+        "tou-bian-duan-liu/1-tou.svg",
+        "tou-bian-duan-liu/2-bian.svg",
+        "tou-bian-duan-liu/3-duan.svg",
+        "tou-bian-duan-liu/4-liu.svg"
+      ]
+    },
+    {
+      "idiom": "东山再起",
+      "images": [
+        "dong-shan-zai-qi/1-dong.svg",
+        "dong-shan-zai-qi/2-shan.svg",
+        "dong-shan-zai-qi/3-zai.svg",
+        "dong-shan-zai-qi/4-qi.svg"
+      ]
+    },
+    {
+      "idiom": "破镜重圆",
+      "images": [
+        "po-jing-zhong-yuan/1-po.svg",
+        "po-jing-zhong-yuan/2-jing.svg",
+        "po-jing-zhong-yuan/3-zhong.svg",
+        "po-jing-zhong-yuan/4-yuan.svg"
+      ]
+    },
+    {
+      "idiom": "青梅竹马",
+      "images": [
+        "qing-mei-zhu-ma/1-qing.svg",
+        "qing-mei-zhu-ma/2-mei.svg",
+        "qing-mei-zhu-ma/3-zhu.svg",
+        "qing-mei-zhu-ma/4-ma.svg"
+      ]
+    },
+    {
+      "idiom": "两小无猜",
+      "images": [
+        "liang-xiao-wu-cai/1-liang.svg",
+        "liang-xiao-wu-cai/2-xiao.svg",
+        "liang-xiao-wu-cai/3-wu.svg",
+        "liang-xiao-wu-cai/4-cai.svg"
+      ]
+    },
+    {
+      "idiom": "登堂入室",
+      "images": [
+        "deng-tang-ru-shi/1-deng.svg",
+        "deng-tang-ru-shi/2-tang.svg",
+        "deng-tang-ru-shi/3-ru.svg",
+        "deng-tang-ru-shi/4-shi.svg"
+      ]
+    },
+    {
+      "idiom": "高山流水",
+      "images": [
+        "gao-shan-liu-shui/1-gao.svg",
+        "gao-shan-liu-shui/2-shan.svg",
+        "gao-shan-liu-shui/3-liu.svg",
+        "gao-shan-liu-shui/4-shui.svg"
+      ]
+    },
+    {
+      "idiom": "曲高和寡",
+      "images": [
+        "qu-gao-he-gua/1-qu.svg",
+        "qu-gao-he-gua/2-gao.svg",
+        "qu-gao-he-gua/3-he.svg",
+        "qu-gao-he-gua/4-gua.svg"
+      ]
+    },
+    {
+      "idiom": "专心致志",
+      "images": [
+        "zhuan-xin-zhi-zhi/1-zhuan.svg",
+        "zhuan-xin-zhi-zhi/2-xin.svg",
+        "zhuan-xin-zhi-zhi/3-zhi.svg",
+        "zhuan-xin-zhi-zhi/4-zhi.svg"
+      ]
+    },
+    {
+      "idiom": "聚精会神",
+      "images": [
+        "ju-jing-hui-shen/1-ju.svg",
+        "ju-jing-hui-shen/2-jing.svg",
+        "ju-jing-hui-shen/3-hui.svg",
+        "ju-jing-hui-shen/4-shen.svg"
+      ]
+    },
+    {
+      "idiom": "全神贯注",
+      "images": [
+        "quan-shen-guan-zhu/1-quan.svg",
+        "quan-shen-guan-zhu/2-shen.svg",
+        "quan-shen-guan-zhu/3-guan.svg",
+        "quan-shen-guan-zhu/4-zhu.svg"
+      ]
+    },
+    {
+      "idiom": "孜孜不倦",
+      "images": [
+        "zi-zi-bu-juan/1-zi.svg",
+        "zi-zi-bu-juan/2-zi.svg",
+        "zi-zi-bu-juan/3-bu.svg",
+        "zi-zi-bu-juan/4-juan.svg"
+      ]
+    },
+    {
+      "idiom": "勤学苦练",
+      "images": [
+        "qin-xue-ku-lian/1-qin.svg",
+        "qin-xue-ku-lian/2-xue.svg",
+        "qin-xue-ku-lian/3-ku.svg",
+        "qin-xue-ku-lian/4-lian.svg"
+      ]
+    },
+    {
+      "idiom": "博览群书",
+      "images": [
+        "bo-lan-qun-shu/1-bo.svg",
+        "bo-lan-qun-shu/2-lan.svg",
+        "bo-lan-qun-shu/3-qun.svg",
+        "bo-lan-qun-shu/4-shu.svg"
+      ]
+    },
+    {
+      "idiom": "学而不厌",
+      "images": [
+        "xue-er-bu-yan/1-xue.svg",
+        "xue-er-bu-yan/2-er.svg",
+        "xue-er-bu-yan/3-bu.svg",
+        "xue-er-bu-yan/4-yan.svg"
+      ]
+    },
+    {
+      "idiom": "诲人不倦",
+      "images": [
+        "hui-ren-bu-juan/1-hui.svg",
+        "hui-ren-bu-juan/2-ren.svg",
+        "hui-ren-bu-juan/3-bu.svg",
+        "hui-ren-bu-juan/4-juan.svg"
+      ]
+    },
+    {
+      "idiom": "温故知新",
+      "images": [
+        "wen-gu-zhi-xin/1-wen.svg",
+        "wen-gu-zhi-xin/2-gu.svg",
+        "wen-gu-zhi-xin/3-zhi.svg",
+        "wen-gu-zhi-xin/4-xin.svg"
+      ]
+    },
+    {
+      "idiom": "举一反三",
+      "images": [
+        "ju-yi-fan-san/1-ju.svg",
+        "ju-yi-fan-san/2-yi.svg",
+        "ju-yi-fan-san/3-fan.svg",
+        "ju-yi-fan-san/4-san.svg"
+      ]
+    },
+    {
+      "idiom": "触类旁通",
+      "images": [
+        "chu-lei-pang-tong/1-chu.svg",
+        "chu-lei-pang-tong/2-lei.svg",
+        "chu-lei-pang-tong/3-pang.svg",
+        "chu-lei-pang-tong/4-tong.svg"
+      ]
+    },
+    {
+      "idiom": "豁然开朗",
+      "images": [
+        "huo-ran-kai-lang/1-huo.svg",
+        "huo-ran-kai-lang/2-ran.svg",
+        "huo-ran-kai-lang/3-kai.svg",
+        "huo-ran-kai-lang/4-lang.svg"
+      ]
+    },
+    {
+      "idiom": "茅塞顿开",
+      "images": [
+        "mao-se-dun-kai/1-mao.svg",
+        "mao-se-dun-kai/2-se.svg",
+        "mao-se-dun-kai/3-dun.svg",
+        "mao-se-dun-kai/4-kai.svg"
+      ]
+    },
+    {
+      "idiom": "融会贯通",
+      "images": [
+        "rong-hui-guan-tong/1-rong.svg",
+        "rong-hui-guan-tong/2-hui.svg",
+        "rong-hui-guan-tong/3-guan.svg",
+        "rong-hui-guan-tong/4-tong.svg"
+      ]
+    },
+    {
+      "idiom": "循序渐进",
+      "images": [
+        "xun-xu-jian-jin/1-xun.svg",
+        "xun-xu-jian-jin/2-xu.svg",
+        "xun-xu-jian-jin/3-jian.svg",
+        "xun-xu-jian-jin/4-jin.svg"
+      ]
+    },
+    {
+      "idiom": "持之以恒",
+      "images": [
+        "chi-zhi-yi-heng/1-chi.svg",
+        "chi-zhi-yi-heng/2-zhi.svg",
+        "chi-zhi-yi-heng/3-yi.svg",
+        "chi-zhi-yi-heng/4-heng.svg"
+      ]
+    },
+    {
+      "idiom": "锲而不舍",
+      "images": [
+        "qie-er-bu-she/1-qie.svg",
+        "qie-er-bu-she/2-er.svg",
+        "qie-er-bu-she/3-bu.svg",
+        "qie-er-bu-she/4-she.svg"
+      ]
+    },
+    {
+      "idiom": "水滴石穿",
+      "images": [
+        "shui-di-shi-chuan/1-shui.svg",
+        "shui-di-shi-chuan/2-di.svg",
+        "shui-di-shi-chuan/3-shi.svg",
+        "shui-di-shi-chuan/4-chuan.svg"
+      ]
+    },
+    {
+      "idiom": "绳锯木断",
+      "images": [
+        "sheng-ju-mu-duan/1-sheng.svg",
+        "sheng-ju-mu-duan/2-ju.svg",
+        "sheng-ju-mu-duan/3-mu.svg",
+        "sheng-ju-mu-duan/4-duan.svg"
+      ]
+    },
+    {
+      "idiom": "磨杵成针",
+      "images": [
+        "mo-chu-cheng-zhen/1-mo.svg",
+        "mo-chu-cheng-zhen/2-chu.svg",
+        "mo-chu-cheng-zhen/3-cheng.svg",
+        "mo-chu-cheng-zhen/4-zhen.svg"
+      ]
+    },
+    {
+      "idiom": "积少成多",
+      "images": [
+        "ji-shao-cheng-duo/1-ji.svg",
+        "ji-shao-cheng-duo/2-shao.svg",
+        "ji-shao-cheng-duo/3-cheng.svg",
+        "ji-shao-cheng-duo/4-duo.svg"
+      ]
+    },
+    {
+      "idiom": "聚沙成塔",
+      "images": [
+        "ju-sha-cheng-ta/1-ju.svg",
+        "ju-sha-cheng-ta/2-sha.svg",
+        "ju-sha-cheng-ta/3-cheng.svg",
+        "ju-sha-cheng-ta/4-ta.svg"
+      ]
+    },
+    {
+      "idiom": "集腋成裘",
+      "images": [
+        "ji-ye-cheng-qiu/1-ji.svg",
+        "ji-ye-cheng-qiu/2-ye.svg",
+        "ji-ye-cheng-qiu/3-cheng.svg",
+        "ji-ye-cheng-qiu/4-qiu.svg"
+      ]
+    },
+    {
+      "idiom": "博古通今",
+      "images": [
+        "bo-gu-tong-jin/1-bo.svg",
+        "bo-gu-tong-jin/2-gu.svg",
+        "bo-gu-tong-jin/3-tong.svg",
+        "bo-gu-tong-jin/4-jin.svg"
+      ]
+    },
+    {
+      "idiom": "学富五车",
+      "images": [
+        "xue-fu-wu-che/1-xue.svg",
+        "xue-fu-wu-che/2-fu.svg",
+        "xue-fu-wu-che/3-wu.svg",
+        "xue-fu-wu-che/4-che.svg"
+      ]
+    },
+    {
+      "idiom": "满腹经纶",
+      "images": [
+        "man-fu-jing-lun/1-man.svg",
+        "man-fu-jing-lun/2-fu.svg",
+        "man-fu-jing-lun/3-jing.svg",
+        "man-fu-jing-lun/4-lun.svg"
+      ]
+    },
+    {
+      "idiom": "才华横溢",
+      "images": [
+        "cai-hua-heng-yi/1-cai.svg",
+        "cai-hua-heng-yi/2-hua.svg",
+        "cai-hua-heng-yi/3-heng.svg",
+        "cai-hua-heng-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "出类拔萃",
+      "images": [
+        "chu-lei-ba-cui/1-chu.svg",
+        "chu-lei-ba-cui/2-lei.svg",
+        "chu-lei-ba-cui/3-ba.svg",
+        "chu-lei-ba-cui/4-cui.svg"
+      ]
+    },
+    {
+      "idiom": "卓尔不群",
+      "images": [
+        "zhuo-er-bu-qun/1-zhuo.svg",
+        "zhuo-er-bu-qun/2-er.svg",
+        "zhuo-er-bu-qun/3-bu.svg",
+        "zhuo-er-bu-qun/4-qun.svg"
+      ]
+    },
+    {
+      "idiom": "精益求精",
+      "images": [
+        "jing-yi-qiu-jing/1-jing.svg",
+        "jing-yi-qiu-jing/2-yi.svg",
+        "jing-yi-qiu-jing/3-qiu.svg",
+        "jing-yi-qiu-jing/4-jing.svg"
+      ]
+    },
+    {
+      "idiom": "一丝不苟",
+      "images": [
+        "yi-si-bu-gou/1-yi.svg",
+        "yi-si-bu-gou/2-si.svg",
+        "yi-si-bu-gou/3-bu.svg",
+        "yi-si-bu-gou/4-gou.svg"
+      ]
+    },
+    {
+      "idiom": "字斟句酌",
+      "images": [
+        "zi-zhen-ju-zhuo/1-zi.svg",
+        "zi-zhen-ju-zhuo/2-zhen.svg",
+        "zi-zhen-ju-zhuo/3-ju.svg",
+        "zi-zhen-ju-zhuo/4-zhuo.svg"
+      ]
+    },
+    {
+      "idiom": "咬文嚼字",
+      "images": [
+        "yao-wen-jiao-zi/1-yao.svg",
+        "yao-wen-jiao-zi/2-wen.svg",
+        "yao-wen-jiao-zi/3-jiao.svg",
+        "yao-wen-jiao-zi/4-zi.svg"
+      ]
+    },
+    {
+      "idiom": "寻根问底",
+      "images": [
+        "xun-gen-wen-di/1-xun.svg",
+        "xun-gen-wen-di/2-gen.svg",
+        "xun-gen-wen-di/3-wen.svg",
+        "xun-gen-wen-di/4-di.svg"
+      ]
+    },
+    {
+      "idiom": "追根究底",
+      "images": [
+        "zhui-gen-jiu-di/1-zhui.svg",
+        "zhui-gen-jiu-di/2-gen.svg",
+        "zhui-gen-jiu-di/3-jiu.svg",
+        "zhui-gen-jiu-di/4-di.svg"
+      ]
+    },
+    {
+      "idiom": "坚韧不拔",
+      "images": [
+        "jian-ren-bu-ba/1-jian.svg",
+        "jian-ren-bu-ba/2-ren.svg",
+        "jian-ren-bu-ba/3-bu.svg",
+        "jian-ren-bu-ba/4-ba.svg"
+      ]
+    },
+    {
+      "idiom": "百折不挠",
+      "images": [
+        "bai-zhe-bu-nao/1-bai.svg",
+        "bai-zhe-bu-nao/2-zhe.svg",
+        "bai-zhe-bu-nao/3-bu.svg",
+        "bai-zhe-bu-nao/4-nao.svg"
+      ]
+    },
+    {
+      "idiom": "勇往直前",
+      "images": [
+        "yong-wang-zhi-qian/1-yong.svg",
+        "yong-wang-zhi-qian/2-wang.svg",
+        "yong-wang-zhi-qian/3-zhi.svg",
+        "yong-wang-zhi-qian/4-qian.svg"
+      ]
+    },
+    {
+      "idiom": "无所畏惧",
+      "images": [
+        "wu-suo-wei-ju/1-wu.svg",
+        "wu-suo-wei-ju/2-suo.svg",
+        "wu-suo-wei-ju/3-wei.svg",
+        "wu-suo-wei-ju/4-ju.svg"
+      ]
+    },
+    {
+      "idiom": "大义凛然",
+      "images": [
+        "da-yi-lin-ran/1-da.svg",
+        "da-yi-lin-ran/2-yi.svg",
+        "da-yi-lin-ran/3-lin.svg",
+        "da-yi-lin-ran/4-ran.svg"
+      ]
+    },
+    {
+      "idiom": "临危不惧",
+      "images": [
+        "lin-wei-bu-ju/1-lin.svg",
+        "lin-wei-bu-ju/2-wei.svg",
+        "lin-wei-bu-ju/3-bu.svg",
+        "lin-wei-bu-ju/4-ju.svg"
+      ]
+    },
+    {
+      "idiom": "泰然自若",
+      "images": [
+        "tai-ran-zi-ruo/1-tai.svg",
+        "tai-ran-zi-ruo/2-ran.svg",
+        "tai-ran-zi-ruo/3-zi.svg",
+        "tai-ran-zi-ruo/4-ruo.svg"
+      ]
+    },
+    {
+      "idiom": "从容不迫",
+      "images": [
+        "cong-rong-bu-po/1-cong.svg",
+        "cong-rong-bu-po/2-rong.svg",
+        "cong-rong-bu-po/3-bu.svg",
+        "cong-rong-bu-po/4-po.svg"
+      ]
+    },
+    {
+      "idiom": "处变不惊",
+      "images": [
+        "chu-bian-bu-jing/1-chu.svg",
+        "chu-bian-bu-jing/2-bian.svg",
+        "chu-bian-bu-jing/3-bu.svg",
+        "chu-bian-bu-jing/4-jing.svg"
+      ]
+    },
+    {
+      "idiom": "宠辱不惊",
+      "images": [
+        "chong-ru-bu-jing/1-chong.svg",
+        "chong-ru-bu-jing/2-ru.svg",
+        "chong-ru-bu-jing/3-bu.svg",
+        "chong-ru-bu-jing/4-jing.svg"
+      ]
+    },
+    {
+      "idiom": "心平气和",
+      "images": [
+        "xin-ping-qi-he/1-xin.svg",
+        "xin-ping-qi-he/2-ping.svg",
+        "xin-ping-qi-he/3-qi.svg",
+        "xin-ping-qi-he/4-he.svg"
+      ]
+    },
+    {
+      "idiom": "气定神闲",
+      "images": [
+        "qi-ding-shen-xian/1-qi.svg",
+        "qi-ding-shen-xian/2-ding.svg",
+        "qi-ding-shen-xian/3-shen.svg",
+        "qi-ding-shen-xian/4-xian.svg"
+      ]
+    },
+    {
+      "idiom": "谦虚谨慎",
+      "images": [
+        "qian-xu-jin-shen/1-qian.svg",
+        "qian-xu-jin-shen/2-xu.svg",
+        "qian-xu-jin-shen/3-jin.svg",
+        "qian-xu-jin-shen/4-shen.svg"
+      ]
+    },
+    {
+      "idiom": "戒骄戒躁",
+      "images": [
+        "jie-jiao-jie-zao/1-jie.svg",
+        "jie-jiao-jie-zao/2-jiao.svg",
+        "jie-jiao-jie-zao/3-jie.svg",
+        "jie-jiao-jie-zao/4-zao.svg"
+      ]
+    },
+    {
+      "idiom": "不耻下问",
+      "images": [
+        "bu-chi-xia-wen/1-bu.svg",
+        "bu-chi-xia-wen/2-chi.svg",
+        "bu-chi-xia-wen/3-xia.svg",
+        "bu-chi-xia-wen/4-wen.svg"
+      ]
+    },
+    {
+      "idiom": "虚怀若谷",
+      "images": [
+        "xu-huai-ruo-gu/1-xu.svg",
+        "xu-huai-ruo-gu/2-huai.svg",
+        "xu-huai-ruo-gu/3-ruo.svg",
+        "xu-huai-ruo-gu/4-gu.svg"
+      ]
+    },
+    {
+      "idiom": "从善如流",
+      "images": [
+        "cong-shan-ru-liu/1-cong.svg",
+        "cong-shan-ru-liu/2-shan.svg",
+        "cong-shan-ru-liu/3-ru.svg",
+        "cong-shan-ru-liu/4-liu.svg"
+      ]
+    },
+    {
+      "idiom": "严于律己",
+      "images": [
+        "yan-yu-lv-ji/1-yan.svg",
+        "yan-yu-lv-ji/2-yu.svg",
+        "yan-yu-lv-ji/3-lv.svg",
+        "yan-yu-lv-ji/4-ji.svg"
+      ]
+    },
+    {
+      "idiom": "宽以待人",
+      "images": [
+        "kuan-yi-dai-ren/1-kuan.svg",
+        "kuan-yi-dai-ren/2-yi.svg",
+        "kuan-yi-dai-ren/3-dai.svg",
+        "kuan-yi-dai-ren/4-ren.svg"
+      ]
+    },
+    {
+      "idiom": "助人为乐",
+      "images": [
+        "zhu-ren-wei-le/1-zhu.svg",
+        "zhu-ren-wei-le/2-ren.svg",
+        "zhu-ren-wei-le/3-wei.svg",
+        "zhu-ren-wei-le/4-le.svg"
+      ]
+    },
+    {
+      "idiom": "拾金不昧",
+      "images": [
+        "shi-jin-bu-mei/1-shi.svg",
+        "shi-jin-bu-mei/2-jin.svg",
+        "shi-jin-bu-mei/3-bu.svg",
+        "shi-jin-bu-mei/4-mei.svg"
+      ]
+    },
+    {
+      "idiom": "诚实守信",
+      "images": [
+        "cheng-shi-shou-xin/1-cheng.svg",
+        "cheng-shi-shou-xin/2-shi.svg",
+        "cheng-shi-shou-xin/3-shou.svg",
+        "cheng-shi-shou-xin/4-xin.svg"
+      ]
+    },
+    {
+      "idiom": "言而有信",
+      "images": [
+        "yan-er-you-xin/1-yan.svg",
+        "yan-er-you-xin/2-er.svg",
+        "yan-er-you-xin/3-you.svg",
+        "yan-er-you-xin/4-xin.svg"
+      ]
+    },
+    {
+      "idiom": "一诺千金",
+      "images": [
+        "yi-nuo-qian-jin/1-yi.svg",
+        "yi-nuo-qian-jin/2-nuo.svg",
+        "yi-nuo-qian-jin/3-qian.svg",
+        "yi-nuo-qian-jin/4-jin.svg"
+      ]
+    },
+    {
+      "idiom": "表里如一",
+      "images": [
+        "biao-li-ru-yi/1-biao.svg",
+        "biao-li-ru-yi/2-li.svg",
+        "biao-li-ru-yi/3-ru.svg",
+        "biao-li-ru-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "光明磊落",
+      "images": [
+        "guang-ming-lei-luo/1-guang.svg",
+        "guang-ming-lei-luo/2-ming.svg",
+        "guang-ming-lei-luo/3-lei.svg",
+        "guang-ming-lei-luo/4-luo.svg"
+      ]
+    },
+    {
+      "idiom": "堂堂正正",
+      "images": [
+        "tang-tang-zheng-zheng/1-tang.svg",
+        "tang-tang-zheng-zheng/2-tang.svg",
+        "tang-tang-zheng-zheng/3-zheng.svg",
+        "tang-tang-zheng-zheng/4-zheng.svg"
+      ]
+    },
+    {
+      "idiom": "刚正不阿",
+      "images": [
+        "gang-zheng-bu-a/1-gang.svg",
+        "gang-zheng-bu-a/2-zheng.svg",
+        "gang-zheng-bu-a/3-bu.svg",
+        "gang-zheng-bu-a/4-a.svg"
+      ]
+    },
+    {
+      "idiom": "大公无私",
+      "images": [
+        "da-gong-wu-si/1-da.svg",
+        "da-gong-wu-si/2-gong.svg",
+        "da-gong-wu-si/3-wu.svg",
+        "da-gong-wu-si/4-si.svg"
+      ]
+    },
+    {
+      "idiom": "克己奉公",
+      "images": [
+        "ke-ji-feng-gong/1-ke.svg",
+        "ke-ji-feng-gong/2-ji.svg",
+        "ke-ji-feng-gong/3-feng.svg",
+        "ke-ji-feng-gong/4-gong.svg"
+      ]
+    },
+    {
+      "idiom": "廉洁奉公",
+      "images": [
+        "lian-jie-feng-gong/1-lian.svg",
+        "lian-jie-feng-gong/2-jie.svg",
+        "lian-jie-feng-gong/3-feng.svg",
+        "lian-jie-feng-gong/4-gong.svg"
+      ]
+    },
+    {
+      "idiom": "忠心耿耿",
+      "images": [
+        "zhong-xin-geng-geng/1-zhong.svg",
+        "zhong-xin-geng-geng/2-xin.svg",
+        "zhong-xin-geng-geng/3-geng.svg",
+        "zhong-xin-geng-geng/4-geng.svg"
+      ]
+    },
+    {
+      "idiom": "赤胆忠心",
+      "images": [
+        "chi-dan-zhong-xin/1-chi.svg",
+        "chi-dan-zhong-xin/2-dan.svg",
+        "chi-dan-zhong-xin/3-zhong.svg",
+        "chi-dan-zhong-xin/4-xin.svg"
+      ]
+    },
+    {
+      "idiom": "舍己为人",
+      "images": [
+        "she-ji-wei-ren/1-she.svg",
+        "she-ji-wei-ren/2-ji.svg",
+        "she-ji-wei-ren/3-wei.svg",
+        "she-ji-wei-ren/4-ren.svg"
+      ]
+    },
+    {
+      "idiom": "奋不顾身",
+      "images": [
+        "fen-bu-gu-shen/1-fen.svg",
+        "fen-bu-gu-shen/2-bu.svg",
+        "fen-bu-gu-shen/3-gu.svg",
+        "fen-bu-gu-shen/4-shen.svg"
+      ]
+    },
+    {
+      "idiom": "挺身而出",
+      "images": [
+        "ting-shen-er-chu/1-ting.svg",
+        "ting-shen-er-chu/2-shen.svg",
+        "ting-shen-er-chu/3-er.svg",
+        "ting-shen-er-chu/4-chu.svg"
+      ]
+    },
+    {
+      "idiom": "见义勇为",
+      "images": [
+        "jian-yi-yong-wei/1-jian.svg",
+        "jian-yi-yong-wei/2-yi.svg",
+        "jian-yi-yong-wei/3-yong.svg",
+        "jian-yi-yong-wei/4-wei.svg"
+      ]
+    },
+    {
+      "idiom": "雪中送炭",
+      "images": [
+        "xue-zhong-song-tan/1-xue.svg",
+        "xue-zhong-song-tan/2-zhong.svg",
+        "xue-zhong-song-tan/3-song.svg",
+        "xue-zhong-song-tan/4-tan.svg"
+      ]
+    },
+    {
+      "idiom": "患难与共",
+      "images": [
+        "huan-nan-yu-gong/1-huan.svg",
+        "huan-nan-yu-gong/2-nan.svg",
+        "huan-nan-yu-gong/3-yu.svg",
+        "huan-nan-yu-gong/4-gong.svg"
+      ]
+    },
+    {
+      "idiom": "风雨同舟",
+      "images": [
+        "feng-yu-tong-zhou/1-feng.svg",
+        "feng-yu-tong-zhou/2-yu.svg",
+        "feng-yu-tong-zhou/3-tong.svg",
+        "feng-yu-tong-zhou/4-zhou.svg"
+      ]
+    },
+    {
+      "idiom": "同舟共济",
+      "images": [
+        "tong-zhou-gong-ji/1-tong.svg",
+        "tong-zhou-gong-ji/2-zhou.svg",
+        "tong-zhou-gong-ji/3-gong.svg",
+        "tong-zhou-gong-ji/4-ji.svg"
+      ]
+    },
+    {
+      "idiom": "肝胆相照",
+      "images": [
+        "gan-dan-xiang-zhao/1-gan.svg",
+        "gan-dan-xiang-zhao/2-dan.svg",
+        "gan-dan-xiang-zhao/3-xiang.svg",
+        "gan-dan-xiang-zhao/4-zhao.svg"
+      ]
+    },
+    {
+      "idiom": "志同道合",
+      "images": [
+        "zhi-tong-dao-he/1-zhi.svg",
+        "zhi-tong-dao-he/2-tong.svg",
+        "zhi-tong-dao-he/3-dao.svg",
+        "zhi-tong-dao-he/4-he.svg"
+      ]
+    },
+    {
+      "idiom": "情同手足",
+      "images": [
+        "qing-tong-shou-zu/1-qing.svg",
+        "qing-tong-shou-zu/2-tong.svg",
+        "qing-tong-shou-zu/3-shou.svg",
+        "qing-tong-shou-zu/4-zu.svg"
+      ]
+    },
+    {
+      "idiom": "莫逆之交",
+      "images": [
+        "mo-ni-zhi-jiao/1-mo.svg",
+        "mo-ni-zhi-jiao/2-ni.svg",
+        "mo-ni-zhi-jiao/3-zhi.svg",
+        "mo-ni-zhi-jiao/4-jiao.svg"
+      ]
+    },
+    {
+      "idiom": "心心相印",
+      "images": [
+        "xin-xin-xiang-yin/1-xin.svg",
+        "xin-xin-xiang-yin/2-xin.svg",
+        "xin-xin-xiang-yin/3-xiang.svg",
+        "xin-xin-xiang-yin/4-yin.svg"
+      ]
+    },
+    {
+      "idiom": "形影不离",
+      "images": [
+        "xing-ying-bu-li/1-xing.svg",
+        "xing-ying-bu-li/2-ying.svg",
+        "xing-ying-bu-li/3-bu.svg",
+        "xing-ying-bu-li/4-li.svg"
+      ]
+    },
+    {
+      "idiom": "推心置腹",
+      "images": [
+        "tui-xin-zhi-fu/1-tui.svg",
+        "tui-xin-zhi-fu/2-xin.svg",
+        "tui-xin-zhi-fu/3-zhi.svg",
+        "tui-xin-zhi-fu/4-fu.svg"
+      ]
+    },
+    {
+      "idiom": "实事求是",
+      "images": [
+        "shi-shi-qiu-shi/1-shi.svg",
+        "shi-shi-qiu-shi/2-shi.svg",
+        "shi-shi-qiu-shi/3-qiu.svg",
+        "shi-shi-qiu-shi/4-shi.svg"
+      ]
+    },
+    {
+      "idiom": "脚踏实地",
+      "images": [
+        "jiao-ta-shi-di/1-jiao.svg",
+        "jiao-ta-shi-di/2-ta.svg",
+        "jiao-ta-shi-di/3-shi.svg",
+        "jiao-ta-shi-di/4-di.svg"
+      ]
+    },
+    {
+      "idiom": "稳扎稳打",
+      "images": [
+        "wen-zha-wen-da/1-wen.svg",
+        "wen-zha-wen-da/2-zha.svg",
+        "wen-zha-wen-da/3-wen.svg",
+        "wen-zha-wen-da/4-da.svg"
+      ]
+    },
+    {
+      "idiom": "量力而行",
+      "images": [
+        "liang-li-er-xing/1-liang.svg",
+        "liang-li-er-xing/2-li.svg",
+        "liang-li-er-xing/3-er.svg",
+        "liang-li-er-xing/4-xing.svg"
+      ]
+    },
+    {
+      "idiom": "按部就班",
+      "images": [
+        "an-bu-jiu-ban/1-an.svg",
+        "an-bu-jiu-ban/2-bu.svg",
+        "an-bu-jiu-ban/3-jiu.svg",
+        "an-bu-jiu-ban/4-ban.svg"
+      ]
+    },
+    {
+      "idiom": "有条不紊",
+      "images": [
+        "you-tiao-bu-wen/1-you.svg",
+        "you-tiao-bu-wen/2-tiao.svg",
+        "you-tiao-bu-wen/3-bu.svg",
+        "you-tiao-bu-wen/4-wen.svg"
+      ]
+    },
+    {
+      "idiom": "井井有条",
+      "images": [
+        "jing-jing-you-tiao/1-jing.svg",
+        "jing-jing-you-tiao/2-jing.svg",
+        "jing-jing-you-tiao/3-you.svg",
+        "jing-jing-you-tiao/4-tiao.svg"
+      ]
+    },
+    {
+      "idiom": "深思熟虑",
+      "images": [
+        "shen-si-shu-lv/1-shen.svg",
+        "shen-si-shu-lv/2-si.svg",
+        "shen-si-shu-lv/3-shu.svg",
+        "shen-si-shu-lv/4-lv.svg"
+      ]
+    },
+    {
+      "idiom": "三思而行",
+      "images": [
+        "san-si-er-xing/1-san.svg",
+        "san-si-er-xing/2-si.svg",
+        "san-si-er-xing/3-er.svg",
+        "san-si-er-xing/4-xing.svg"
+      ]
+    },
+    {
+      "idiom": "未雨绸缪",
+      "images": [
+        "wei-yu-chou-mou/1-wei.svg",
+        "wei-yu-chou-mou/2-yu.svg",
+        "wei-yu-chou-mou/3-chou.svg",
+        "wei-yu-chou-mou/4-mou.svg"
+      ]
+    },
+    {
+      "idiom": "防患未然",
+      "images": [
+        "fang-huan-wei-ran/1-fang.svg",
+        "fang-huan-wei-ran/2-huan.svg",
+        "fang-huan-wei-ran/3-wei.svg",
+        "fang-huan-wei-ran/4-ran.svg"
+      ]
+    },
+    {
+      "idiom": "有备无患",
+      "images": [
+        "you-bei-wu-huan/1-you.svg",
+        "you-bei-wu-huan/2-bei.svg",
+        "you-bei-wu-huan/3-wu.svg",
+        "you-bei-wu-huan/4-huan.svg"
+      ]
+    },
+    {
+      "idiom": "居安思危",
+      "images": [
+        "ju-an-si-wei/1-ju.svg",
+        "ju-an-si-wei/2-an.svg",
+        "ju-an-si-wei/3-si.svg",
+        "ju-an-si-wei/4-wei.svg"
+      ]
+    },
+    {
+      "idiom": "见微知著",
+      "images": [
+        "jian-wei-zhi-zhu/1-jian.svg",
+        "jian-wei-zhi-zhu/2-wei.svg",
+        "jian-wei-zhi-zhu/3-zhi.svg",
+        "jian-wei-zhi-zhu/4-zhu.svg"
+      ]
+    },
+    {
+      "idiom": "一叶知秋",
+      "images": [
+        "yi-ye-zhi-qiu/1-yi.svg",
+        "yi-ye-zhi-qiu/2-ye.svg",
+        "yi-ye-zhi-qiu/3-zhi.svg",
+        "yi-ye-zhi-qiu/4-qiu.svg"
+      ]
+    },
+    {
+      "idiom": "管中窥豹",
+      "images": [
+        "guan-zhong-kui-bao/1-guan.svg",
+        "guan-zhong-kui-bao/2-zhong.svg",
+        "guan-zhong-kui-bao/3-kui.svg",
+        "guan-zhong-kui-bao/4-bao.svg"
+      ]
+    },
+    {
+      "idiom": "以小见大",
+      "images": [
+        "yi-xiao-jian-da/1-yi.svg",
+        "yi-xiao-jian-da/2-xiao.svg",
+        "yi-xiao-jian-da/3-jian.svg",
+        "yi-xiao-jian-da/4-da.svg"
+      ]
+    },
+    {
+      "idiom": "由表及里",
+      "images": [
+        "you-biao-ji-li/1-you.svg",
+        "you-biao-ji-li/2-biao.svg",
+        "you-biao-ji-li/3-ji.svg",
+        "you-biao-ji-li/4-li.svg"
+      ]
+    },
+    {
+      "idiom": "去伪存真",
+      "images": [
+        "qu-wei-cun-zhen/1-qu.svg",
+        "qu-wei-cun-zhen/2-wei.svg",
+        "qu-wei-cun-zhen/3-cun.svg",
+        "qu-wei-cun-zhen/4-zhen.svg"
+      ]
+    },
+    {
+      "idiom": "明辨是非",
+      "images": [
+        "ming-bian-shi-fei/1-ming.svg",
+        "ming-bian-shi-fei/2-bian.svg",
+        "ming-bian-shi-fei/3-shi.svg",
+        "ming-bian-shi-fei/4-fei.svg"
+      ]
+    },
+    {
+      "idiom": "恍然大悟",
+      "images": [
+        "huang-ran-da-wu/1-huang.svg",
+        "huang-ran-da-wu/2-ran.svg",
+        "huang-ran-da-wu/3-da.svg",
+        "huang-ran-da-wu/4-wu.svg"
+      ]
+    },
+    {
+      "idiom": "大彻大悟",
+      "images": [
+        "da-che-da-wu/1-da.svg",
+        "da-che-da-wu/2-che.svg",
+        "da-che-da-wu/3-da.svg",
+        "da-che-da-wu/4-wu.svg"
+      ]
+    },
+    {
+      "idiom": "柳暗花明",
+      "images": [
+        "liu-an-hua-ming/1-liu.svg",
+        "liu-an-hua-ming/2-an.svg",
+        "liu-an-hua-ming/3-hua.svg",
+        "liu-an-hua-ming/4-ming.svg"
+      ]
+    },
+    {
+      "idiom": "峰回路转",
+      "images": [
+        "feng-hui-lu-zhuan/1-feng.svg",
+        "feng-hui-lu-zhuan/2-hui.svg",
+        "feng-hui-lu-zhuan/3-lu.svg",
+        "feng-hui-lu-zhuan/4-zhuan.svg"
+      ]
+    },
+    {
+      "idiom": "绝处逢生",
+      "images": [
+        "jue-chu-feng-sheng/1-jue.svg",
+        "jue-chu-feng-sheng/2-chu.svg",
+        "jue-chu-feng-sheng/3-feng.svg",
+        "jue-chu-feng-sheng/4-sheng.svg"
+      ]
+    },
+    {
+      "idiom": "起死回生",
+      "images": [
+        "qi-si-hui-sheng/1-qi.svg",
+        "qi-si-hui-sheng/2-si.svg",
+        "qi-si-hui-sheng/3-hui.svg",
+        "qi-si-hui-sheng/4-sheng.svg"
+      ]
+    },
+    {
+      "idiom": "转危为安",
+      "images": [
+        "zhuan-wei-wei-an/1-zhuan.svg",
+        "zhuan-wei-wei-an/2-wei.svg",
+        "zhuan-wei-wei-an/3-wei.svg",
+        "zhuan-wei-wei-an/4-an.svg"
+      ]
+    },
+    {
+      "idiom": "化险为夷",
+      "images": [
+        "hua-xian-wei-yi/1-hua.svg",
+        "hua-xian-wei-yi/2-xian.svg",
+        "hua-xian-wei-yi/3-wei.svg",
+        "hua-xian-wei-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "因祸得福",
+      "images": [
+        "yin-huo-de-fu/1-yin.svg",
+        "yin-huo-de-fu/2-huo.svg",
+        "yin-huo-de-fu/3-de.svg",
+        "yin-huo-de-fu/4-fu.svg"
+      ]
+    },
+    {
+      "idiom": "物极必反",
+      "images": [
+        "wu-ji-bi-fan/1-wu.svg",
+        "wu-ji-bi-fan/2-ji.svg",
+        "wu-ji-bi-fan/3-bi.svg",
+        "wu-ji-bi-fan/4-fan.svg"
+      ]
+    },
+    {
+      "idiom": "否极泰来",
+      "images": [
+        "pi-ji-tai-lai/1-pi.svg",
+        "pi-ji-tai-lai/2-ji.svg",
+        "pi-ji-tai-lai/3-tai.svg",
+        "pi-ji-tai-lai/4-lai.svg"
+      ]
+    },
+    {
+      "idiom": "苦尽甘来",
+      "images": [
+        "ku-jin-gan-lai/1-ku.svg",
+        "ku-jin-gan-lai/2-jin.svg",
+        "ku-jin-gan-lai/3-gan.svg",
+        "ku-jin-gan-lai/4-lai.svg"
+      ]
+    },
+    {
+      "idiom": "事半功倍",
+      "images": [
+        "shi-ban-gong-bei/1-shi.svg",
+        "shi-ban-gong-bei/2-ban.svg",
+        "shi-ban-gong-bei/3-gong.svg",
+        "shi-ban-gong-bei/4-bei.svg"
+      ]
+    },
+    {
+      "idiom": "事倍功半",
+      "images": [
+        "shi-bei-gong-ban/1-shi.svg",
+        "shi-bei-gong-ban/2-bei.svg",
+        "shi-bei-gong-ban/3-gong.svg",
+        "shi-bei-gong-ban/4-ban.svg"
+      ]
+    },
+    {
+      "idiom": "一举两得",
+      "images": [
+        "yi-ju-liang-de/1-yi.svg",
+        "yi-ju-liang-de/2-ju.svg",
+        "yi-ju-liang-de/3-liang.svg",
+        "yi-ju-liang-de/4-de.svg"
+      ]
+    },
+    {
+      "idiom": "两全其美",
+      "images": [
+        "liang-quan-qi-mei/1-liang.svg",
+        "liang-quan-qi-mei/2-quan.svg",
+        "liang-quan-qi-mei/3-qi.svg",
+        "liang-quan-qi-mei/4-mei.svg"
+      ]
+    },
+    {
+      "idiom": "水到渠成",
+      "images": [
+        "shui-dao-qu-cheng/1-shui.svg",
+        "shui-dao-qu-cheng/2-dao.svg",
+        "shui-dao-qu-cheng/3-qu.svg",
+        "shui-dao-qu-cheng/4-cheng.svg"
+      ]
+    },
+    {
+      "idiom": "瓜熟蒂落",
+      "images": [
+        "gua-shu-di-luo/1-gua.svg",
+        "gua-shu-di-luo/2-shu.svg",
+        "gua-shu-di-luo/3-di.svg",
+        "gua-shu-di-luo/4-luo.svg"
+      ]
+    },
+    {
+      "idiom": "顺理成章",
+      "images": [
+        "shun-li-cheng-zhang/1-shun.svg",
+        "shun-li-cheng-zhang/2-li.svg",
+        "shun-li-cheng-zhang/3-cheng.svg",
+        "shun-li-cheng-zhang/4-zhang.svg"
+      ]
+    },
+    {
+      "idiom": "理所当然",
+      "images": [
+        "li-suo-dang-ran/1-li.svg",
+        "li-suo-dang-ran/2-suo.svg",
+        "li-suo-dang-ran/3-dang.svg",
+        "li-suo-dang-ran/4-ran.svg"
+      ]
+    },
+    {
+      "idiom": "迎刃而解",
+      "images": [
+        "ying-ren-er-jie/1-ying.svg",
+        "ying-ren-er-jie/2-ren.svg",
+        "ying-ren-er-jie/3-er.svg",
+        "ying-ren-er-jie/4-jie.svg"
+      ]
+    },
+    {
+      "idiom": "游刃有余",
+      "images": [
+        "you-ren-you-yu/1-you.svg",
+        "you-ren-you-yu/2-ren.svg",
+        "you-ren-you-yu/3-you.svg",
+        "you-ren-you-yu/4-yu.svg"
+      ]
+    },
+    {
+      "idiom": "驾轻就熟",
+      "images": [
+        "jia-qing-jiu-shu/1-jia.svg",
+        "jia-qing-jiu-shu/2-qing.svg",
+        "jia-qing-jiu-shu/3-jiu.svg",
+        "jia-qing-jiu-shu/4-shu.svg"
+      ]
+    },
+    {
+      "idiom": "熟能生巧",
+      "images": [
+        "shu-neng-sheng-qiao/1-shu.svg",
+        "shu-neng-sheng-qiao/2-neng.svg",
+        "shu-neng-sheng-qiao/3-sheng.svg",
+        "shu-neng-sheng-qiao/4-qiao.svg"
+      ]
+    },
+    {
+      "idiom": "得心应手",
+      "images": [
+        "de-xin-ying-shou/1-de.svg",
+        "de-xin-ying-shou/2-xin.svg",
+        "de-xin-ying-shou/3-ying.svg",
+        "de-xin-ying-shou/4-shou.svg"
+      ]
+    },
+    {
+      "idiom": "运用自如",
+      "images": [
+        "yun-yong-zi-ru/1-yun.svg",
+        "yun-yong-zi-ru/2-yong.svg",
+        "yun-yong-zi-ru/3-zi.svg",
+        "yun-yong-zi-ru/4-ru.svg"
+      ]
+    },
+    {
+      "idiom": "随机应变",
+      "images": [
+        "sui-ji-ying-bian/1-sui.svg",
+        "sui-ji-ying-bian/2-ji.svg",
+        "sui-ji-ying-bian/3-ying.svg",
+        "sui-ji-ying-bian/4-bian.svg"
+      ]
+    },
+    {
+      "idiom": "因地制宜",
+      "images": [
+        "yin-di-zhi-yi/1-yin.svg",
+        "yin-di-zhi-yi/2-di.svg",
+        "yin-di-zhi-yi/3-zhi.svg",
+        "yin-di-zhi-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "因材施教",
+      "images": [
+        "yin-cai-shi-jiao/1-yin.svg",
+        "yin-cai-shi-jiao/2-cai.svg",
+        "yin-cai-shi-jiao/3-shi.svg",
+        "yin-cai-shi-jiao/4-jiao.svg"
+      ]
+    },
+    {
+      "idiom": "因人而异",
+      "images": [
+        "yin-ren-er-yi/1-yin.svg",
+        "yin-ren-er-yi/2-ren.svg",
+        "yin-ren-er-yi/3-er.svg",
+        "yin-ren-er-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "对症下药",
+      "images": [
+        "dui-zheng-xia-yao/1-dui.svg",
+        "dui-zheng-xia-yao/2-zheng.svg",
+        "dui-zheng-xia-yao/3-xia.svg",
+        "dui-zheng-xia-yao/4-yao.svg"
+      ]
+    },
+    {
+      "idiom": "药到病除",
+      "images": [
+        "yao-dao-bing-chu/1-yao.svg",
+        "yao-dao-bing-chu/2-dao.svg",
+        "yao-dao-bing-chu/3-bing.svg",
+        "yao-dao-bing-chu/4-chu.svg"
+      ]
+    },
+    {
+      "idiom": "立竿见影",
+      "images": [
+        "li-gan-jian-ying/1-li.svg",
+        "li-gan-jian-ying/2-gan.svg",
+        "li-gan-jian-ying/3-jian.svg",
+        "li-gan-jian-ying/4-ying.svg"
+      ]
+    },
+    {
+      "idiom": "奋发图强",
+      "images": [
+        "fen-fa-tu-qiang/1-fen.svg",
+        "fen-fa-tu-qiang/2-fa.svg",
+        "fen-fa-tu-qiang/3-tu.svg",
+        "fen-fa-tu-qiang/4-qiang.svg"
+      ]
+    },
+    {
+      "idiom": "励精图治",
+      "images": [
+        "li-jing-tu-zhi/1-li.svg",
+        "li-jing-tu-zhi/2-jing.svg",
+        "li-jing-tu-zhi/3-tu.svg",
+        "li-jing-tu-zhi/4-zhi.svg"
+      ]
+    },
+    {
+      "idiom": "锐意进取",
+      "images": [
+        "rui-yi-jin-qu/1-rui.svg",
+        "rui-yi-jin-qu/2-yi.svg",
+        "rui-yi-jin-qu/3-jin.svg",
+        "rui-yi-jin-qu/4-qu.svg"
+      ]
+    },
+    {
+      "idiom": "自强不息",
+      "images": [
+        "zi-qiang-bu-xi/1-zi.svg",
+        "zi-qiang-bu-xi/2-qiang.svg",
+        "zi-qiang-bu-xi/3-bu.svg",
+        "zi-qiang-bu-xi/4-xi.svg"
+      ]
+    },
+    {
+      "idiom": "厚德载物",
+      "images": [
+        "hou-de-zai-wu/1-hou.svg",
+        "hou-de-zai-wu/2-de.svg",
+        "hou-de-zai-wu/3-zai.svg",
+        "hou-de-zai-wu/4-wu.svg"
+      ]
+    },
+    {
+      "idiom": "建功立业",
+      "images": [
+        "jian-gong-li-ye/1-jian.svg",
+        "jian-gong-li-ye/2-gong.svg",
+        "jian-gong-li-ye/3-li.svg",
+        "jian-gong-li-ye/4-ye.svg"
+      ]
+    },
+    {
+      "idiom": "大有可为",
+      "images": [
+        "da-you-ke-wei/1-da.svg",
+        "da-you-ke-wei/2-you.svg",
+        "da-you-ke-wei/3-ke.svg",
+        "da-you-ke-wei/4-wei.svg"
+      ]
+    },
+    {
+      "idiom": "前程似锦",
+      "images": [
+        "qian-cheng-si-jin/1-qian.svg",
+        "qian-cheng-si-jin/2-cheng.svg",
+        "qian-cheng-si-jin/3-si.svg",
+        "qian-cheng-si-jin/4-jin.svg"
+      ]
+    },
+    {
+      "idiom": "鹏程万里",
+      "images": [
+        "peng-cheng-wan-li/1-peng.svg",
+        "peng-cheng-wan-li/2-cheng.svg",
+        "peng-cheng-wan-li/3-wan.svg",
+        "peng-cheng-wan-li/4-li.svg"
+      ]
+    },
+    {
+      "idiom": "大展宏图",
+      "images": [
+        "da-zhan-hong-tu/1-da.svg",
+        "da-zhan-hong-tu/2-zhan.svg",
+        "da-zhan-hong-tu/3-hong.svg",
+        "da-zhan-hong-tu/4-tu.svg"
+      ]
+    },
+    {
+      "idiom": "飞黄腾达",
+      "images": [
+        "fei-huang-teng-da/1-fei.svg",
+        "fei-huang-teng-da/2-huang.svg",
+        "fei-huang-teng-da/3-teng.svg",
+        "fei-huang-teng-da/4-da.svg"
+      ]
+    },
+    {
+      "idiom": "蒸蒸日上",
+      "images": [
+        "zheng-zheng-ri-shang/1-zheng.svg",
+        "zheng-zheng-ri-shang/2-zheng.svg",
+        "zheng-zheng-ri-shang/3-ri.svg",
+        "zheng-zheng-ri-shang/4-shang.svg"
+      ]
+    },
+    {
+      "idiom": "欣欣向荣",
+      "images": [
+        "xin-xin-xiang-rong/1-xin.svg",
+        "xin-xin-xiang-rong/2-xin.svg",
+        "xin-xin-xiang-rong/3-xiang.svg",
+        "xin-xin-xiang-rong/4-rong.svg"
+      ]
+    },
+    {
+      "idiom": "蓬勃向上",
+      "images": [
+        "peng-bo-xiang-shang/1-peng.svg",
+        "peng-bo-xiang-shang/2-bo.svg",
+        "peng-bo-xiang-shang/3-xiang.svg",
+        "peng-bo-xiang-shang/4-shang.svg"
+      ]
+    },
+    {
+      "idiom": "日新月异",
+      "images": [
+        "ri-xin-yue-yi/1-ri.svg",
+        "ri-xin-yue-yi/2-xin.svg",
+        "ri-xin-yue-yi/3-yue.svg",
+        "ri-xin-yue-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "突飞猛进",
+      "images": [
+        "tu-fei-meng-jin/1-tu.svg",
+        "tu-fei-meng-jin/2-fei.svg",
+        "tu-fei-meng-jin/3-meng.svg",
+        "tu-fei-meng-jin/4-jin.svg"
+      ]
+    },
+    {
+      "idiom": "一日千里",
+      "images": [
+        "yi-ri-qian-li/1-yi.svg",
+        "yi-ri-qian-li/2-ri.svg",
+        "yi-ri-qian-li/3-qian.svg",
+        "yi-ri-qian-li/4-li.svg"
+      ]
+    },
+    {
+      "idiom": "马到成功",
+      "images": [
+        "ma-dao-cheng-gong/1-ma.svg",
+        "ma-dao-cheng-gong/2-dao.svg",
+        "ma-dao-cheng-gong/3-cheng.svg",
+        "ma-dao-cheng-gong/4-gong.svg"
+      ]
+    },
+    {
+      "idiom": "旗开得胜",
+      "images": [
+        "qi-kai-de-sheng/1-qi.svg",
+        "qi-kai-de-sheng/2-kai.svg",
+        "qi-kai-de-sheng/3-de.svg",
+        "qi-kai-de-sheng/4-sheng.svg"
+      ]
+    },
+    {
+      "idiom": "大功告成",
+      "images": [
+        "da-gong-gao-cheng/1-da.svg",
+        "da-gong-gao-cheng/2-gong.svg",
+        "da-gong-gao-cheng/3-gao.svg",
+        "da-gong-gao-cheng/4-cheng.svg"
+      ]
+    },
+    {
+      "idiom": "功德圆满",
+      "images": [
+        "gong-de-yuan-man/1-gong.svg",
+        "gong-de-yuan-man/2-de.svg",
+        "gong-de-yuan-man/3-yuan.svg",
+        "gong-de-yuan-man/4-man.svg"
+      ]
+    },
+    {
+      "idiom": "硕果累累",
+      "images": [
+        "shuo-guo-lei-lei/1-shuo.svg",
+        "shuo-guo-lei-lei/2-guo.svg",
+        "shuo-guo-lei-lei/3-lei.svg",
+        "shuo-guo-lei-lei/4-lei.svg"
+      ]
+    },
+    {
+      "idiom": "满载而归",
+      "images": [
+        "man-zai-er-gui/1-man.svg",
+        "man-zai-er-gui/2-zai.svg",
+        "man-zai-er-gui/3-er.svg",
+        "man-zai-er-gui/4-gui.svg"
+      ]
+    },
+    {
+      "idiom": "名利双收",
+      "images": [
+        "ming-li-shuang-shou/1-ming.svg",
+        "ming-li-shuang-shou/2-li.svg",
+        "ming-li-shuang-shou/3-shuang.svg",
+        "ming-li-shuang-shou/4-shou.svg"
+      ]
+    },
+    {
+      "idiom": "功成名就",
+      "images": [
+        "gong-cheng-ming-jiu/1-gong.svg",
+        "gong-cheng-ming-jiu/2-cheng.svg",
+        "gong-cheng-ming-jiu/3-ming.svg",
+        "gong-cheng-ming-jiu/4-jiu.svg"
+      ]
+    },
+    {
+      "idiom": "衣锦还乡",
+      "images": [
+        "yi-jin-huan-xiang/1-yi.svg",
+        "yi-jin-huan-xiang/2-jin.svg",
+        "yi-jin-huan-xiang/3-huan.svg",
+        "yi-jin-huan-xiang/4-xiang.svg"
+      ]
+    },
+    {
+      "idiom": "光宗耀祖",
+      "images": [
+        "guang-zong-yao-zu/1-guang.svg",
+        "guang-zong-yao-zu/2-zong.svg",
+        "guang-zong-yao-zu/3-yao.svg",
+        "guang-zong-yao-zu/4-zu.svg"
+      ]
+    },
+    {
+      "idiom": "扬眉吐气",
+      "images": [
+        "yang-mei-tu-qi/1-yang.svg",
+        "yang-mei-tu-qi/2-mei.svg",
+        "yang-mei-tu-qi/3-tu.svg",
+        "yang-mei-tu-qi/4-qi.svg"
+      ]
+    },
+    {
+      "idiom": "意气风发",
+      "images": [
+        "yi-qi-feng-fa/1-yi.svg",
+        "yi-qi-feng-fa/2-qi.svg",
+        "yi-qi-feng-fa/3-feng.svg",
+        "yi-qi-feng-fa/4-fa.svg"
+      ]
+    },
+    {
+      "idiom": "豪情壮志",
+      "images": [
+        "hao-qing-zhuang-zhi/1-hao.svg",
+        "hao-qing-zhuang-zhi/2-qing.svg",
+        "hao-qing-zhuang-zhi/3-zhuang.svg",
+        "hao-qing-zhuang-zhi/4-zhi.svg"
+      ]
+    },
+    {
+      "idiom": "雄心壮志",
+      "images": [
+        "xiong-xin-zhuang-zhi/1-xiong.svg",
+        "xiong-xin-zhuang-zhi/2-xin.svg",
+        "xiong-xin-zhuang-zhi/3-zhuang.svg",
+        "xiong-xin-zhuang-zhi/4-zhi.svg"
+      ]
+    },
+    {
+      "idiom": "壮志凌云",
+      "images": [
+        "zhuang-zhi-ling-yun/1-zhuang.svg",
+        "zhuang-zhi-ling-yun/2-zhi.svg",
+        "zhuang-zhi-ling-yun/3-ling.svg",
+        "zhuang-zhi-ling-yun/4-yun.svg"
+      ]
+    },
+    {
+      "idiom": "胸怀大志",
+      "images": [
+        "xiong-huai-da-zhi/1-xiong.svg",
+        "xiong-huai-da-zhi/2-huai.svg",
+        "xiong-huai-da-zhi/3-da.svg",
+        "xiong-huai-da-zhi/4-zhi.svg"
+      ]
+    },
+    {
+      "idiom": "志在四方",
+      "images": [
+        "zhi-zai-si-fang/1-zhi.svg",
+        "zhi-zai-si-fang/2-zai.svg",
+        "zhi-zai-si-fang/3-si.svg",
+        "zhi-zai-si-fang/4-fang.svg"
+      ]
+    },
+    {
+      "idiom": "老当益壮",
+      "images": [
+        "lao-dang-yi-zhuang/1-lao.svg",
+        "lao-dang-yi-zhuang/2-dang.svg",
+        "lao-dang-yi-zhuang/3-yi.svg",
+        "lao-dang-yi-zhuang/4-zhuang.svg"
+      ]
+    },
+    {
+      "idiom": "宝刀未老",
+      "images": [
+        "bao-dao-wei-lao/1-bao.svg",
+        "bao-dao-wei-lao/2-dao.svg",
+        "bao-dao-wei-lao/3-wei.svg",
+        "bao-dao-wei-lao/4-lao.svg"
+      ]
+    },
+    {
+      "idiom": "老有所为",
+      "images": [
+        "lao-you-suo-wei/1-lao.svg",
+        "lao-you-suo-wei/2-you.svg",
+        "lao-you-suo-wei/3-suo.svg",
+        "lao-you-suo-wei/4-wei.svg"
+      ]
+    },
+    {
+      "idiom": "大器晚成",
+      "images": [
+        "da-qi-wan-cheng/1-da.svg",
+        "da-qi-wan-cheng/2-qi.svg",
+        "da-qi-wan-cheng/3-wan.svg",
+        "da-qi-wan-cheng/4-cheng.svg"
+      ]
+    },
+    {
+      "idiom": "后起之秀",
+      "images": [
+        "hou-qi-zhi-xiu/1-hou.svg",
+        "hou-qi-zhi-xiu/2-qi.svg",
+        "hou-qi-zhi-xiu/3-zhi.svg",
+        "hou-qi-zhi-xiu/4-xiu.svg"
+      ]
+    },
+    {
+      "idiom": "春暖花开",
+      "images": [
+        "chun-nuan-hua-kai/1-chun.svg",
+        "chun-nuan-hua-kai/2-nuan.svg",
+        "chun-nuan-hua-kai/3-hua.svg",
+        "chun-nuan-hua-kai/4-kai.svg"
+      ]
+    },
+    {
+      "idiom": "鸟语花香",
+      "images": [
+        "niao-yu-hua-xiang/1-niao.svg",
+        "niao-yu-hua-xiang/2-yu.svg",
+        "niao-yu-hua-xiang/3-hua.svg",
+        "niao-yu-hua-xiang/4-xiang.svg"
+      ]
+    },
+    {
+      "idiom": "百花齐放",
+      "images": [
+        "bai-hua-qi-fang/1-bai.svg",
+        "bai-hua-qi-fang/2-hua.svg",
+        "bai-hua-qi-fang/3-qi.svg",
+        "bai-hua-qi-fang/4-fang.svg"
+      ]
+    },
+    {
+      "idiom": "万紫千红",
+      "images": [
+        "wan-zi-qian-hong/1-wan.svg",
+        "wan-zi-qian-hong/2-zi.svg",
+        "wan-zi-qian-hong/3-qian.svg",
+        "wan-zi-qian-hong/4-hong.svg"
+      ]
+    },
+    {
+      "idiom": "姹紫嫣红",
+      "images": [
+        "cha-zi-yan-hong/1-cha.svg",
+        "cha-zi-yan-hong/2-zi.svg",
+        "cha-zi-yan-hong/3-yan.svg",
+        "cha-zi-yan-hong/4-hong.svg"
+      ]
+    },
+    {
+      "idiom": "花红柳绿",
+      "images": [
+        "hua-hong-liu-lv/1-hua.svg",
+        "hua-hong-liu-lv/2-hong.svg",
+        "hua-hong-liu-lv/3-liu.svg",
+        "hua-hong-liu-lv/4-lv.svg"
+      ]
+    },
+    {
+      "idiom": "草长莺飞",
+      "images": [
+        "cao-zhang-ying-fei/1-cao.svg",
+        "cao-zhang-ying-fei/2-zhang.svg",
+        "cao-zhang-ying-fei/3-ying.svg",
+        "cao-zhang-ying-fei/4-fei.svg"
+      ]
+    },
+    {
+      "idiom": "春意盎然",
+      "images": [
+        "chun-yi-ang-ran/1-chun.svg",
+        "chun-yi-ang-ran/2-yi.svg",
+        "chun-yi-ang-ran/3-ang.svg",
+        "chun-yi-ang-ran/4-ran.svg"
+      ]
+    },
+    {
+      "idiom": "生机勃勃",
+      "images": [
+        "sheng-ji-bo-bo/1-sheng.svg",
+        "sheng-ji-bo-bo/2-ji.svg",
+        "sheng-ji-bo-bo/3-bo.svg",
+        "sheng-ji-bo-bo/4-bo.svg"
+      ]
+    },
+    {
+      "idiom": "骄阳似火",
+      "images": [
+        "jiao-yang-si-huo/1-jiao.svg",
+        "jiao-yang-si-huo/2-yang.svg",
+        "jiao-yang-si-huo/3-si.svg",
+        "jiao-yang-si-huo/4-huo.svg"
+      ]
+    },
+    {
+      "idiom": "烈日炎炎",
+      "images": [
+        "lie-ri-yan-yan/1-lie.svg",
+        "lie-ri-yan-yan/2-ri.svg",
+        "lie-ri-yan-yan/3-yan.svg",
+        "lie-ri-yan-yan/4-yan.svg"
+      ]
+    },
+    {
+      "idiom": "汗流浃背",
+      "images": [
+        "han-liu-jia-bei/1-han.svg",
+        "han-liu-jia-bei/2-liu.svg",
+        "han-liu-jia-bei/3-jia.svg",
+        "han-liu-jia-bei/4-bei.svg"
+      ]
+    },
+    {
+      "idiom": "绿树成荫",
+      "images": [
+        "lv-shu-cheng-yin/1-lv.svg",
+        "lv-shu-cheng-yin/2-shu.svg",
+        "lv-shu-cheng-yin/3-cheng.svg",
+        "lv-shu-cheng-yin/4-yin.svg"
+      ]
+    },
+    {
+      "idiom": "枝繁叶茂",
+      "images": [
+        "zhi-fan-ye-mao/1-zhi.svg",
+        "zhi-fan-ye-mao/2-fan.svg",
+        "zhi-fan-ye-mao/3-ye.svg",
+        "zhi-fan-ye-mao/4-mao.svg"
+      ]
+    },
+    {
+      "idiom": "郁郁葱葱",
+      "images": [
+        "yu-yu-cong-cong/1-yu.svg",
+        "yu-yu-cong-cong/2-yu.svg",
+        "yu-yu-cong-cong/3-cong.svg",
+        "yu-yu-cong-cong/4-cong.svg"
+      ]
+    },
+    {
+      "idiom": "秋高气爽",
+      "images": [
+        "qiu-gao-qi-shuang/1-qiu.svg",
+        "qiu-gao-qi-shuang/2-gao.svg",
+        "qiu-gao-qi-shuang/3-qi.svg",
+        "qiu-gao-qi-shuang/4-shuang.svg"
+      ]
+    },
+    {
+      "idiom": "天高云淡",
+      "images": [
+        "tian-gao-yun-dan/1-tian.svg",
+        "tian-gao-yun-dan/2-gao.svg",
+        "tian-gao-yun-dan/3-yun.svg",
+        "tian-gao-yun-dan/4-dan.svg"
+      ]
+    },
+    {
+      "idiom": "金桂飘香",
+      "images": [
+        "jin-gui-piao-xiang/1-jin.svg",
+        "jin-gui-piao-xiang/2-gui.svg",
+        "jin-gui-piao-xiang/3-piao.svg",
+        "jin-gui-piao-xiang/4-xiang.svg"
+      ]
+    },
+    {
+      "idiom": "层林尽染",
+      "images": [
+        "ceng-lin-jin-ran/1-ceng.svg",
+        "ceng-lin-jin-ran/2-lin.svg",
+        "ceng-lin-jin-ran/3-jin.svg",
+        "ceng-lin-jin-ran/4-ran.svg"
+      ]
+    },
+    {
+      "idiom": "落叶知秋",
+      "images": [
+        "luo-ye-zhi-qiu/1-luo.svg",
+        "luo-ye-zhi-qiu/2-ye.svg",
+        "luo-ye-zhi-qiu/3-zhi.svg",
+        "luo-ye-zhi-qiu/4-qiu.svg"
+      ]
+    },
+    {
+      "idiom": "冰天雪地",
+      "images": [
+        "bing-tian-xue-di/1-bing.svg",
+        "bing-tian-xue-di/2-tian.svg",
+        "bing-tian-xue-di/3-xue.svg",
+        "bing-tian-xue-di/4-di.svg"
+      ]
+    },
+    {
+      "idiom": "白雪皑皑",
+      "images": [
+        "bai-xue-ai-ai/1-bai.svg",
+        "bai-xue-ai-ai/2-xue.svg",
+        "bai-xue-ai-ai/3-ai.svg",
+        "bai-xue-ai-ai/4-ai.svg"
+      ]
+    },
+    {
+      "idiom": "银装素裹",
+      "images": [
+        "yin-zhuang-su-guo/1-yin.svg",
+        "yin-zhuang-su-guo/2-zhuang.svg",
+        "yin-zhuang-su-guo/3-su.svg",
+        "yin-zhuang-su-guo/4-guo.svg"
+      ]
+    },
+    {
+      "idiom": "风雪交加",
+      "images": [
+        "feng-xue-jiao-jia/1-feng.svg",
+        "feng-xue-jiao-jia/2-xue.svg",
+        "feng-xue-jiao-jia/3-jiao.svg",
+        "feng-xue-jiao-jia/4-jia.svg"
+      ]
+    },
+    {
+      "idiom": "天寒地冻",
+      "images": [
+        "tian-han-di-dong/1-tian.svg",
+        "tian-han-di-dong/2-han.svg",
+        "tian-han-di-dong/3-di.svg",
+        "tian-han-di-dong/4-dong.svg"
+      ]
+    },
+    {
+      "idiom": "滴水成冰",
+      "images": [
+        "di-shui-cheng-bing/1-di.svg",
+        "di-shui-cheng-bing/2-shui.svg",
+        "di-shui-cheng-bing/3-cheng.svg",
+        "di-shui-cheng-bing/4-bing.svg"
+      ]
+    },
+    {
+      "idiom": "风和日丽",
+      "images": [
+        "feng-he-ri-li/1-feng.svg",
+        "feng-he-ri-li/2-he.svg",
+        "feng-he-ri-li/3-ri.svg",
+        "feng-he-ri-li/4-li.svg"
+      ]
+    },
+    {
+      "idiom": "阳光明媚",
+      "images": [
+        "yang-guang-ming-mei/1-yang.svg",
+        "yang-guang-ming-mei/2-guang.svg",
+        "yang-guang-ming-mei/3-ming.svg",
+        "yang-guang-ming-mei/4-mei.svg"
+      ]
+    },
+    {
+      "idiom": "碧空如洗",
+      "images": [
+        "bi-kong-ru-xi/1-bi.svg",
+        "bi-kong-ru-xi/2-kong.svg",
+        "bi-kong-ru-xi/3-ru.svg",
+        "bi-kong-ru-xi/4-xi.svg"
+      ]
+    },
+    {
+      "idiom": "万里无云",
+      "images": [
+        "wan-li-wu-yun/1-wan.svg",
+        "wan-li-wu-yun/2-li.svg",
+        "wan-li-wu-yun/3-wu.svg",
+        "wan-li-wu-yun/4-yun.svg"
+      ]
+    },
+    {
+      "idiom": "波光粼粼",
+      "images": [
+        "bo-guang-lin-lin/1-bo.svg",
+        "bo-guang-lin-lin/2-guang.svg",
+        "bo-guang-lin-lin/3-lin.svg",
+        "bo-guang-lin-lin/4-lin.svg"
+      ]
+    },
+    {
+      "idiom": "水天一色",
+      "images": [
+        "shui-tian-yi-se/1-shui.svg",
+        "shui-tian-yi-se/2-tian.svg",
+        "shui-tian-yi-se/3-yi.svg",
+        "shui-tian-yi-se/4-se.svg"
+      ]
+    },
+    {
+      "idiom": "山清水秀",
+      "images": [
+        "shan-qing-shui-xiu/1-shan.svg",
+        "shan-qing-shui-xiu/2-qing.svg",
+        "shan-qing-shui-xiu/3-shui.svg",
+        "shan-qing-shui-xiu/4-xiu.svg"
+      ]
+    },
+    {
+      "idiom": "青山绿水",
+      "images": [
+        "qing-shan-lv-shui/1-qing.svg",
+        "qing-shan-lv-shui/2-shan.svg",
+        "qing-shan-lv-shui/3-lv.svg",
+        "qing-shan-lv-shui/4-shui.svg"
+      ]
+    },
+    {
+      "idiom": "崇山峻岭",
+      "images": [
+        "chong-shan-jun-ling/1-chong.svg",
+        "chong-shan-jun-ling/2-shan.svg",
+        "chong-shan-jun-ling/3-jun.svg",
+        "chong-shan-jun-ling/4-ling.svg"
+      ]
+    },
+    {
+      "idiom": "层峦叠嶂",
+      "images": [
+        "ceng-luan-die-zhang/1-ceng.svg",
+        "ceng-luan-die-zhang/2-luan.svg",
+        "ceng-luan-die-zhang/3-die.svg",
+        "ceng-luan-die-zhang/4-zhang.svg"
+      ]
+    },
+    {
+      "idiom": "悬崖峭壁",
+      "images": [
+        "xuan-ya-qiao-bi/1-xuan.svg",
+        "xuan-ya-qiao-bi/2-ya.svg",
+        "xuan-ya-qiao-bi/3-qiao.svg",
+        "xuan-ya-qiao-bi/4-bi.svg"
+      ]
+    },
+    {
+      "idiom": "怪石嶙峋",
+      "images": [
+        "guai-shi-lin-xun/1-guai.svg",
+        "guai-shi-lin-xun/2-shi.svg",
+        "guai-shi-lin-xun/3-lin.svg",
+        "guai-shi-lin-xun/4-xun.svg"
+      ]
+    },
+    {
+      "idiom": "一碧万顷",
+      "images": [
+        "yi-bi-wan-qing/1-yi.svg",
+        "yi-bi-wan-qing/2-bi.svg",
+        "yi-bi-wan-qing/3-wan.svg",
+        "yi-bi-wan-qing/4-qing.svg"
+      ]
+    },
+    {
+      "idiom": "一望无际",
+      "images": [
+        "yi-wang-wu-ji/1-yi.svg",
+        "yi-wang-wu-ji/2-wang.svg",
+        "yi-wang-wu-ji/3-wu.svg",
+        "yi-wang-wu-ji/4-ji.svg"
+      ]
+    },
+    {
+      "idiom": "波澜壮阔",
+      "images": [
+        "bo-lan-zhuang-kuo/1-bo.svg",
+        "bo-lan-zhuang-kuo/2-lan.svg",
+        "bo-lan-zhuang-kuo/3-zhuang.svg",
+        "bo-lan-zhuang-kuo/4-kuo.svg"
+      ]
+    },
+    {
+      "idiom": "汹涌澎湃",
+      "images": [
+        "xiong-yong-peng-pai/1-xiong.svg",
+        "xiong-yong-peng-pai/2-yong.svg",
+        "xiong-yong-peng-pai/3-peng.svg",
+        "xiong-yong-peng-pai/4-pai.svg"
+      ]
+    },
+    {
+      "idiom": "惊涛骇浪",
+      "images": [
+        "jing-tao-hai-lang/1-jing.svg",
+        "jing-tao-hai-lang/2-tao.svg",
+        "jing-tao-hai-lang/3-hai.svg",
+        "jing-tao-hai-lang/4-lang.svg"
+      ]
+    },
+    {
+      "idiom": "风平浪静",
+      "images": [
+        "feng-ping-lang-jing/1-feng.svg",
+        "feng-ping-lang-jing/2-ping.svg",
+        "feng-ping-lang-jing/3-lang.svg",
+        "feng-ping-lang-jing/4-jing.svg"
+      ]
+    },
+    {
+      "idiom": "安然无恙",
+      "images": [
+        "an-ran-wu-yang/1-an.svg",
+        "an-ran-wu-yang/2-ran.svg",
+        "an-ran-wu-yang/3-wu.svg",
+        "an-ran-wu-yang/4-yang.svg"
+      ]
+    },
+    {
+      "idiom": "道听途说",
+      "images": [
+        "dao-ting-tu-shuo/1-dao.svg",
+        "dao-ting-tu-shuo/2-ting.svg",
+        "dao-ting-tu-shuo/3-tu.svg",
+        "dao-ting-tu-shuo/4-shuo.svg"
+      ]
+    },
+    {
+      "idiom": "半途而废",
+      "images": [
+        "ban-tu-er-fei/1-ban.svg",
+        "ban-tu-er-fei/2-tu.svg",
+        "ban-tu-er-fei/3-er.svg",
+        "ban-tu-er-fei/4-fei.svg"
+      ]
+    },
+    {
+      "idiom": "囫囵吞枣",
+      "images": [
+        "hu-lun-tun-zao/1-hu.svg",
+        "hu-lun-tun-zao/2-lun.svg",
+        "hu-lun-tun-zao/3-tun.svg",
+        "hu-lun-tun-zao/4-zao.svg"
+      ]
+    },
+    {
+      "idiom": "不求甚解",
+      "images": [
+        "bu-qiu-shen-jie/1-bu.svg",
+        "bu-qiu-shen-jie/2-qiu.svg",
+        "bu-qiu-shen-jie/3-shen.svg",
+        "bu-qiu-shen-jie/4-jie.svg"
+      ]
+    },
+    {
+      "idiom": "断章取义",
+      "images": [
+        "duan-zhang-qu-yi/1-duan.svg",
+        "duan-zhang-qu-yi/2-zhang.svg",
+        "duan-zhang-qu-yi/3-qu.svg",
+        "duan-zhang-qu-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "望文生义",
+      "images": [
+        "wang-wen-sheng-yi/1-wang.svg",
+        "wang-wen-sheng-yi/2-wen.svg",
+        "wang-wen-sheng-yi/3-sheng.svg",
+        "wang-wen-sheng-yi/4-yi.svg"
+      ]
+    },
+    {
+      "idiom": "沽名钓誉",
+      "images": [
+        "gu-ming-diao-yu/1-gu.svg",
+        "gu-ming-diao-yu/2-ming.svg",
+        "gu-ming-diao-yu/3-diao.svg",
+        "gu-ming-diao-yu/4-yu.svg"
+      ]
+    },
+    {
+      "idiom": "哗众取宠",
+      "images": [
+        "hua-zhong-qu-chong/1-hua.svg",
+        "hua-zhong-qu-chong/2-zhong.svg",
+        "hua-zhong-qu-chong/3-qu.svg",
+        "hua-zhong-qu-chong/4-chong.svg"
+      ]
+    },
+    {
+      "idiom": "班门弄斧",
+      "images": [
+        "ban-men-nong-fu/1-ban.svg",
+        "ban-men-nong-fu/2-men.svg",
+        "ban-men-nong-fu/3-nong.svg",
+        "ban-men-nong-fu/4-fu.svg"
+      ]
+    },
+    {
+      "idiom": "蚍蜉撼树",
+      "images": [
+        "pi-fu-han-shu/1-pi.svg",
+        "pi-fu-han-shu/2-fu.svg",
+        "pi-fu-han-shu/3-han.svg",
+        "pi-fu-han-shu/4-shu.svg"
+      ]
+    },
+    {
+      "idiom": "螳臂当车",
+      "images": [
+        "tang-bi-dang-che/1-tang.svg",
+        "tang-bi-dang-che/2-bi.svg",
+        "tang-bi-dang-che/3-dang.svg",
+        "tang-bi-dang-che/4-che.svg"
+      ]
+    }
+  ]
+}

@@ -39,6 +39,8 @@ final class MaterialGenerator
         // 先收齐全部成语再取干扰图块，否则第一个成语取不到其他成语的字图。
         $idioms = [];
         $tileSources = [];
+        $ownCharsList = [];
+        $charByTileId = [];
         foreach (array_values($source['idioms']) as $idiomIndex => $entry) {
             if (!is_array($entry)) {
                 throw new \InvalidArgumentException('题库第 ' . ($idiomIndex + 1) . ' 项必须是对象');
@@ -49,15 +51,19 @@ final class MaterialGenerator
                 throw new \InvalidArgumentException('题库第 ' . ($idiomIndex + 1) . ' 项的 idiom/images 不匹配');
             }
 
+            $characters = preg_split('//u', $idiom, -1, PREG_SPLIT_NO_EMPTY) ?: [];
             $answerTiles = [];
             foreach (array_values($images) as $index => $image) {
                 if (!is_string($image) || preg_match(self::RELATIVE_PATH, $image) !== 1 || str_starts_with($image, '/') || str_contains($image, '..')) {
                     throw new \InvalidArgumentException("题库第 " . ($idiomIndex + 1) . ' 项的图片路径不合法：只能是小写字母、数字、-_./ 组成的相对路径');
                 }
-                $answerTiles[] = $this->tile($idiom, $index, $baseUrl, $image);
+                $tile = $this->tile($idiom, $index, $baseUrl, $image);
+                $answerTiles[] = $tile;
+                $charByTileId[$tile['tileId']] = $characters[$index] ?? '';
             }
             $idioms[] = $idiom;
             $tileSources[] = $answerTiles;
+            $ownCharsList[$idiomIndex] = $characters;
         }
 
         $items = [];
@@ -71,7 +77,7 @@ final class MaterialGenerator
                     'challengeId' => $challengeId,
                     'nonce' => $nonce,
                     'prompt' => $idiom,
-                    'tiles' => $this->decorate($this->shuffle($answerTiles), $this->pickDistractors($tileSources, $idiomIndex, $distractors)),
+                    'tiles' => $this->decorate($this->shuffle($answerTiles), $this->pickDistractors($tileSources, $idiomIndex, $distractors, $ownCharsList[$idiomIndex], $charByTileId)),
                     'selectCount' => count($answerTiles),
                     'expectedHash' => $hasher->make($challengeId, $nonce, $orderedTileIds),
                 ];
@@ -151,14 +157,27 @@ final class MaterialGenerator
         return $decorated;
     }
 
-    /** @param list<list<array{tileId: string, image: string}>> $tileSources */
-    private function pickDistractors(array $tileSources, int $ownIndex, int $count): array
+    /**
+     * 从其他成语中挑干扰图块：排除与目标成语同字的图块，并保证干扰字互不重复，避免视觉同字误判。
+     *
+     * @param list<list<array{tileId: string, image: string}>> $tileSources
+     * @param list<string> $ownChars
+     * @param array<string, string> $charByTileId
+     */
+    private function pickDistractors(array $tileSources, int $ownIndex, int $count, array $ownChars, array $charByTileId): array
     {
+        if ($count <= 0) {
+            return [];
+        }
+
         $pool = [];
         foreach ($tileSources as $index => $tiles) {
             if ($index !== $ownIndex) {
                 foreach ($tiles as $tile) {
-                    $pool[] = $tile;
+                    $char = $charByTileId[$tile['tileId']] ?? '';
+                    if ($char !== '' && !in_array($char, $ownChars, true)) {
+                        $pool[] = ['tile' => $tile, 'char' => $char];
+                    }
                 }
             }
         }
@@ -167,10 +186,16 @@ final class MaterialGenerator
         }
 
         $picked = [];
+        $usedChars = [];
         while (count($picked) < $count && $pool !== []) {
-            $picked[] = $pool[$key = random_int(0, count($pool) - 1)];
+            $candidate = $pool[$key = random_int(0, count($pool) - 1)];
             unset($pool[$key]);
             $pool = array_values($pool);
+            if (isset($usedChars[$candidate['char']])) {
+                continue;
+            }
+            $usedChars[$candidate['char']] = true;
+            $picked[] = $candidate['tile'];
         }
 
         return $picked;
